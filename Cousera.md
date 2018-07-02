@@ -9,3 +9,25 @@
     * [[week_4]]
     * [[week_5]]
     * [[week_6]]
+
+## 英文字幕の日本語化
+azureのtranslateAPIを利用して字幕英語を  
+日本語化するスクリプトをリポジトリに置いてあります　　
+  * 実行方法  
+  `python translate.py -i XXXX.vtt`
+  * 出力内容  
+  同じ階層に「XXXX.srt」「XXXX.srt.style」が出力されます  
+  srtが日本語化された字幕ファイル  
+  styleがそのフォーマットファイル  
+  同じ階層に置いて下さい  
+  また英語字幕ファイルと動画はここから落とせます　　
+
+![ダウンロード画面](https://github.com/takagishi/spade/blob/master/wiki/cousera/translate_1.png)　　 
+
+## 再生環境
+* windows  
+[media player classic](https://mpc-hc.org/)で  
+mp4の再生と表示字幕が選択可能です  
+
+* mac  
+未検証
