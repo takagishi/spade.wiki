@@ -28,3 +28,4 @@ cousera/[受講科目]/week_xx
 
 ## その他
 * [github markdown記法](https://help.github.com/categories/writing-on-github/)
+* [[gitについて]]
