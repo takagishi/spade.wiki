@@ -26,8 +26,14 @@ azureのtranslateAPIを利用して字幕英語を
 
 ## 再生環境
 * windows  
-[media player classic](https://mpc-hc.org/)で  
-mp4の再生と表示字幕が選択可能です  
+  [media player classic](https://mpc-hc.org/)で  
+  mp4の再生と表示字幕が選択可能です  
+  字幕ファイルはgithub常に置いてあります  
+  git clone出来る方はcloneして参照してください  
+  git用の環境がまだ準備できていない方は  
+  githubページからZIPをダウンロードして中にXXX.srtが入っています  
+![ダウンロード画面](https://github.com/takagishi/spade/blob/master/wiki/cousera/clone1.png)  
+  media player classicではツールバーのファイルか再生か表示のどこかで字幕ファイルを選択可能です
 
 * mac  
 未検証
