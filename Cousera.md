@@ -36,7 +36,9 @@ azureのtranslateAPIを利用して字幕英語を
   media player classicではツールバーのファイルか再生か表示のどこかで字幕ファイルを選択可能です
 
 * mac  
-  未検証
+  [VLC](https://www.videolan.org/index.ja.html)で可能です  
+  動画ファイルと字幕ファイルを同名にしておくと自動的に表示されます  
+  別名であっても字幕ファイルを選択する事で表示可能です  
 
 * iPhone  
   [AVPlayer](https://itunes.apple.com/jp/app/avplayer-%E7%84%A1%E3%82%A8%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%89-%E5%AD%97%E5%B9%95-%E5%86%8D%E7%94%9F%E9%80%9F%E5%BA%A6%E8%AA%BF%E7%AF%80/id395680819?mt=8)で
