@@ -38,6 +38,7 @@
 〇Rgf (Regularized Greedy Forest)
 　アンサンブルで使うことをお勧めする別のベースメソッドです。 
 ```
+[[プログラミング課題_WEEK1]]
 ## Feature preprocessing and generation with respect to models
 ## Feature extraction from text and images
 ## Final project
