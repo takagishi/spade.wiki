@@ -99,5 +99,6 @@ normalize variance (biased or unbiased estimate, see link).
 Compute unbiased estimate (use the right value for ddof argument in pd.var or np.var).
 ```
 答え：
+![サンプルプロット](https://github.com/takagishi/spade/blob/master/wiki/cousera/week1_program_plot.png)
 >不偏分散（または標本不偏分散という）: 117167.70229885059  
 >標本統計量:113262.11222222223  
