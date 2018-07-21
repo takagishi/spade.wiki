@@ -1,4 +1,3 @@
-WEEK 1
 # Welcome to "How to win a data science competition"
 ```
 ・競技ルールを読みましょう  
