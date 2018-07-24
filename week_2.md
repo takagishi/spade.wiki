@@ -79,4 +79,14 @@
   時系列データの場合、最後だけ異なる場合、  
 　そのような特徴量からモデルは賢くならないでしょう  
 
+### 追加コンテンツ
+#### 視覚化ツール
++ Seaborn
++ Plotly
++ Bokeh
++ ggplot
++ Graph visualization with NetworkX
+#### その他
++ Biclustering algorithms for sorting corrplots
+
 ***
