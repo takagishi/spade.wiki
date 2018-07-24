@@ -81,12 +81,12 @@
 
 ### 追加コンテンツ
 #### 視覚化ツール
-+ Seaborn
-+ Plotly
-+ Bokeh
-+ ggplot
-+ Graph visualization with NetworkX
++ [Seaborn](https://seaborn.pydata.org/)
++ [Plotly](https://plot.ly/python/)
++ [Bokeh](https://github.com/bokeh/bokeh)
++ [ggplot](http://ggplot.yhathq.com/)
++ [Graph visualization with NetworkX](https://networkx.github.io/)
 #### その他
-+ Biclustering algorithms for sorting corrplots
++ [Biclustering algorithms for sorting corrplots](http://scikit-learn.org/stable/auto_examples/bicluster/plot_spectral_biclustering.html)
 
 ***
