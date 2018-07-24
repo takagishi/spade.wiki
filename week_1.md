@@ -59,7 +59,7 @@
 
 ## 数値
 ### Preprocessing（前処理）
-- Tree-based models
+- Non-tree-based models
     - scaling  
       ![image.png](https://qiita-image-store.s3.amazonaws.com/0/177815/d5b71636-7d2f-31f8-0cc8-6fe0ac56fe3b.png)
         - [MinMaxScaler](http://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.MinMaxScaler.html)
@@ -78,7 +78,7 @@
             - ゼロに近い値は、もう少し区別がつくようになる
     - その他の応用
         - 異なる方法で前処理されたデータのトレーニングモデルを混ぜる。
-- Non-tree-based models
+- Tree-based models
     - 特徴のスケールには依存しない。
 
 ### Feature generation（特徴量生成）
