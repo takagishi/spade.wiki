@@ -49,25 +49,26 @@
     - 座標(coordinate features)
 - データのそれぞれ異なる特徴に対して注意する必要がある理由
     - 特徴を前処理(preprocessing)するため
-        - 非線形の関係(x=pclass, y=target)を線形モデルに当てはめる方法
-            - 説明変数を分けて、それごとにモデルを作る。
-                - pclass値ごとに1つ 線形モデルは、以前の場合よりはるかに良くフィットします。 
-                - ![image.png](https://qiita-image-store.s3.amazonaws.com/0/177815/378cebc8-e909-2618-bf92-b38521fae609.png)
-            - ランダムフォレストの場合は、上記を行う必要はない。
+      非線形の関係(x=pclass, y=target)を線形モデルに当てはめる方法  
+      説明変数を分けて、それごとにモデルを作る。  
+      ※pclass値ごとに1つ 線形モデルは、以前の場合よりはるかに良くフィットします。 　
+      ![image.png](https://qiita-image-store.s3.amazonaws.com/0/177815/378cebc8-e909-2618-bf92-b38521fae609.png)  
+      ※ランダムフォレストの場合は、上記を行う必要はない。　　
     - 特徴を生成(generation)するため
-        - 来週の売り上げ予測をするには、データに週番号を示す特徴を加える必要がある。
+      来週の売り上げ予測をするには、データに週番号を示す特徴を加える必要がある。　　
 
 ## 数値
 ### Preprocessing（前処理）
 - Tree-based models
-    - scaling
-        - ![image.png](https://qiita-image-store.s3.amazonaws.com/0/177815/d5b71636-7d2f-31f8-0cc8-6fe0ac56fe3b.png)
-        - MinMaxScaler
-        - StandardScaler
-    - outlier(外れ値)
-        - ![image.png](https://qiita-image-store.s3.amazonaws.com/0/177815/af6c7f02-4c88-6f56-b17f-710502b47e21.png)
-        - 99パーセンタイルなどを使って、一定の外れ値を除去すべき。(金融データでは winsorizationと呼ばれる)
-    - rank
+    - scaling  
+      ![image.png](https://qiita-image-store.s3.amazonaws.com/0/177815/d5b71636-7d2f-31f8-0cc8-6fe0ac56fe3b.png)
+        - [MinMaxScaler](http://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.MinMaxScaler.html)
+        - [StandardScaler](http://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html)
+    - outlier(外れ値)  
+      ![image.png](https://qiita-image-store.s3.amazonaws.com/0/177815/af6c7f02-4c88-6f56-b17f-710502b47e21.png)  
+      99パーセンタイルなどを使って、一定の外れ値を除去すべき。  
+      　(金融データでは winsorizationと呼ばれる)  
+    - rank 
         - scipyで使える
         - 等しくなるように昇順値の間にスペースを入れる？
     - NNで特に使える前処理
