@@ -86,21 +86,23 @@
 - EDA (Exploratory data analysis)を行ってから、生成するのもよい。
 - 特徴量の生成例
     - 単位当たりの数値
-    - 座標情報を基にした距離
-        - ツリーモデルは掛け算や割り算に弱いし、こういった特徴を作っておけば、木もシンプルになる？
-    - 価格情報の小数部のみを取り出した特徴
-        - 価格に対する人々の知覚の違い
+    - 座標情報を基にした距離  
+      ツリーモデルは掛け算や割り算に弱いし、こういった特徴を作っておけば、木もシンプルになる？
+    - 価格情報の小数部のみを取り出した特徴  
+      価格に対する人々の知覚の違い
 - 想像力（創造力）(creativity)とデータの理解が、有効な特徴生成のカギ。
     
 ## 序数
-- ordinal = ordinal category future (順序カテゴリ特徴量)
-- 例えば、自動車免許のランク、教育のレベル（小中高大）などがある。
-- 数値と順序カテゴリの違いについて注意する必要がある。
-    - 順序カテゴリはその間の差を算出することはできない。
+- ordinal = ordinal category future (順序カテゴリ特徴量)  
+  例えば、自動車免許のランク、教育のレベル（小中高大）などがある。
+- 数値と順序カテゴリの違いについて注意する必要がある。  
+  順序カテゴリはその間の差を算出することはできない。  
+  (小学校と中学校の差分の定義は難しいという事)
 
 ## カテゴリ
 ### 概要
-- カテゴリ特徴量をエンコードする最も簡単な方法は、ユニークな値(主に文字列？)を別の数値にマップすることです。？（Label encoding）下記、２つの方法により、うまく動作する。
+- カテゴリ特徴量をエンコードする最も簡単な方法は、ユニークな値(主に文字列？)を別の数値にマップすることです。？  
+  （Label encoding）下記、２つの方法により、うまく動作する。
     - ツリーメソッドが特徴量を分割できるため。？？
     - ツリーメソッドがカテゴリ内の有用な値の大部分を抽出できるため。？？
     - 逆に、ツリーベースでないモデルは、通常、この機能を効果的に使用できません。
@@ -108,41 +110,49 @@
 
 ### Label encoding
 - 方法１：アルファベット順
-    - S,C,Q → 2,1,3
-    - sklearn.preprocessing.LabelEncoder
+    - S,C,Q → 2,1,3  
+      [sklearn.preprocessing.LabelEncoder](http://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.LabelEncoder.html)
 - 方法２：外観のソート順
-    - S,C,Q→ 1,2,3
-    - pandas.factorize
-    - データが意図をもってそのような順になっていた場合は、この方法は合理的である。
+    - S,C,Q→ 1,2,3  
+      [pandas.factorize](http://pandas.pydata.org/pandas-docs/stable/generated/pandas.factorize.html)  
+      データが意図をもってそのような順になっていた場合は、この方法は合理的である。
 
 ### Frequency encoding
 - 各カテゴリの値 → 各カテゴリの出現頻度 にエンコード
     - S,C,Q→ 0.5,0.3,0.2
-    - encoding = titanic.groupby('EMbarked').size()
-    - encoding = encoding/len(titanic)
-    - titanic['enc'] = titanic.Embarked.map(encoding)
+>      encoding = titanic.groupby('EMbarked').size()
+>      encoding = encoding/len(titanic)
+>      titanic['enc'] = titanic.Embarked.map(encoding)
 - ツリーベースモデルでも、非ツリーベースのモデルでも、周波数エンコードが役立つ。
     - 非ツリーモデルの場合、カテゴリの頻度が目標値と相関する場合、線形モデルはこの依存性を利用する。
     - ツリーモデルの場合、分割数が少なくて済む。
 - カテゴリごとの頻度が同じ場合は周波数エンコーディングは意味がなくなる
-    - 下記方法で確認できる・・？
-        - from scipy.stats import rankdata
+    - 下記方法で確認できる・・？  
+      from scipy.stats import rankdata
 
 ### One-hot encoding
-- 線形、k-nn、NNに効果的。
-    - ![image.png](https://qiita-image-store.s3.amazonaws.com/0/177815/aeb27808-cbc6-51ad-8660-a90fdd1ac5fc.png)
-    - 数値特徴が少なく、one-hotエンコーディングで何百ものバイナリ特徴量が使用される場合、最初のもの(数値特徴)を効率的に使用するツリー・メソッドでは困難になる可能性がある。より正確に言えば、ツリーメソッドは遅くなり、必ずしも結果にたどり着かなくなる。
-    - 疎行列について知っておく必要があります。非ゼロ要素のみを格納することができ、多くのメモリを節約できます。
-    - ゼロ以外の値の数がすべての値の半分よりもはるかに小さい場合は、疎な行列を使用すると意味があります。
+- 線形、k-nn、NNに効果的  
+  ![image.png](https://qiita-image-store.s3.amazonaws.com/0/177815/aeb27808-cbc6-51ad-8660-a90fdd1ac5fc.png)  
+  数値特徴が少なく、one-hotエンコーディングで何百ものバイナリ特徴量が使用される場合、  
+  最初のもの(数値特徴)を効率的に使用するツリー・メソッドでは困難になる可能性がある。  
+  より正確に言えば、ツリーメソッドは遅くなり、必ずしも結果にたどり着かなくなる。
+    - 疎行列(sparce matrix)について知っておく必要があります。  
+      非ゼロ要素のみを格納することができ、多くのメモリを節約できます。
+    - ゼロ以外の値の数がすべての値の半分よりもはるかに小さい場合は、  
+      疎な行列を使用すると意味があります。
     - スパース行列は、カテゴリ特徴量やテキストデータを扱う場合に便利です。
-    -  一般的なライブラリのほとんどは、XGBoost、LightGBM、sklearnなど、これらの疎な行列を直接操作することができます。
-    - ツリーベースおよび非ツリーベースのモデルのカテゴリ機能を事前処理する方法を理解した後、機能の生成を簡単に確認できます。
+    - 一般的なライブラリのほとんどは、XGBoost、LightGBM、sklearnなど、  
+      これらの疎な行列を直接操作することができます。
+    - ツリーベースおよび非ツリーベースのモデルのカテゴリ機能を事前処理する  
+      方法を理解した後、機能の生成を簡単に確認できます。
     - 特徴生成の最も有用な例の1つは、いくつかのカテゴリ特徴間の特徴相互作用である。
     - これは通常、木以外のモデル、すなわち線形モデル、kNNに有用です。
     -  たとえば、ターゲットがPclass特徴量と性別特徴量の両方に依存すると仮定します。
-    -  これが当てはまる場合、線形モデルはこれらの2つの特徴量の可能なすべての組み合わせについて予測を調整し、より良い結果を得ることができます。
-    -  どうすればこれを実現できますか？この相互作用を追加するには、列とワンホットエンコーディングの両方の文字列を単純に連結します。
-    -  ![image.png](https://qiita-image-store.s3.amazonaws.com/0/177815/d16dbebd-89f5-3a66-d0a9-f5a5d77ae8b4.png)
+    -  これが当てはまる場合、線形モデルはこれらの2つの特徴量の可能な  
+       すべての組み合わせについて予測を調整し、より良い結果を得ることができます。
+    -  どうすればこれを実現できますか？この相互作用を追加するには、  
+       列とワンホットエンコーディングの両方の文字列を単純に連結します。  
+       ![image.png](https://qiita-image-store.s3.amazonaws.com/0/177815/d16dbebd-89f5-3a66-d0a9-f5a5d77ae8b4.png)  
     -  線形モデルはすべての相互作用に最適な係数を見つけて改善することができます。
 
 ### 要約
@@ -156,9 +166,9 @@
 # 日時、座標特徴量
 ## 日時
 - 2つ?に分けられる
-    - その瞬間（タイムスタンプ）
-        - 秒、分、時、日、月、年などの特徴を追加することができます。
-            - データ内の反復パターンを取り込むのに便利
+    - その瞬間（タイムスタンプ）  
+      秒、分、時、日、月、年などの特徴を追加することができます。  
+      ※データ内の反復パターンを取り込むのに便利  
     - 経過時間
         - 低独立性
             - 1970/1/1 0:00:00からの経過時間
@@ -174,8 +184,8 @@
 - 最も地価の高いグリッドとの距離
 - クラスターの中心との距離
 - エリア周辺のオブジェクトの集計統計（領域または極性として解釈できる）
-- 決定木を使う場合は、座標自体を回転させると精度よく分割できる場合がある。
-- ![image.png](https://qiita-image-store.s3.amazonaws.com/0/177815/423438e4-b46f-1626-63a7-f95d4e282cd0.png)
+- 決定木を使う場合は、座標自体を回転させると精度よく分割できる場合がある。  
+  ![image.png](https://qiita-image-store.s3.amazonaws.com/0/177815/423438e4-b46f-1626-63a7-f95d4e282cd0.png)
 
 
 # 欠損値の扱い
@@ -183,82 +193,85 @@
     - ヒストグラムを描く
     - 変な数字に置き換えられている場合を抽出できる。
 - Fillna approaches
-    - -999,-1,etc
-        - 全く関係のないカテゴリを追加して、置き換える。
-        - ツリーメソッドにとっては良い。
-        - →線形ネットワークの精度が落ちやすい。
-    - mean, median
-        - 平均や最頻値に置き換える。
-        - ツリーメソッドだと、欠損値を持つオブジェクトを選択することは難しくなります。？
-    - Reconstruct value
-        - isnullフラグをつける
-        - これにより平均値または中央値を計算しながら、ツリーやニューラルネットワークの問題を解決できます？
-        - 欠点は、データセット内の列の数が倍になること
-    - 既知のデータの間の差の中間の値で補完することも可能？
-        - 欠損値を予測するモデルの訓練
-    - テストデータにあって、学習データに存在しないようなカテゴリがある場合は、例えば学習データで頻度カテゴリを作成するなど、学習、テスト共通で使える項目を増やすのも手。
+    - -999,-1,etc  
+      全く関係のないカテゴリを追加して、置き換える。  
+      ツリーメソッドにとっては良い。  
+      →線形ネットワークの精度が落ちやすい。  
+    - mean, median  
+      平均や最頻値に置き換える。  
+      ツリーメソッドだと、欠損値を持つオブジェクトを選択することは難しくなります。？  
+    - Reconstruct value  
+      isnullフラグをつける  
+      これにより平均値または中央値を計算しながら、  
+      ツリーやニューラルネットワークの問題を解決できます？  
+      欠点は、データセット内の列の数が倍になること
+    - 既知のデータの間の差の中間の値で補完することも可能？  
+      欠損値を予測するモデルの訓練  
+    - テストデータにあって、学習データに存在しないようなカテゴリがある場合は、  
+      例えば学習データで頻度カテゴリを作成するなど、学習、テスト共通で使える項目を増やすのも手。
     - ![image.png](https://qiita-image-store.s3.amazonaws.com/0/177815/f36f682b-cc01-e3b5-5306-f9c09a799009.png)
 - まとめ
-    - １．状況に応じて、欠損値を埋めるための方法を選ぶ。
-    - ２．-999や平均、中央値で置き換えるのがよく使われる。
-    - ３． また欠けている値は既に主催者によって何かに置き換えられます。
-        -  この場合、値のない行を正確に知りたい場合は、ヒストグラムをブラウズして調べることができます。
-    - ４．バイナリ特徴量である、isnull項目が有益
-        - 一般に、特徴量の有用性を低下させる可能性があるため、特徴量生成前に欠損値を置き換えることは避けてください。
-    - ５． そして最終的に、Xgboostは数字を直接扱うことができず、時にはスコアをより良く変えることができます。
+    1. 状況に応じて、欠損値を埋めるための方法を選ぶ。
+    1. -999や平均、中央値で置き換えるのがよく使われる。
+    1. また欠けている値は既に主催者によって何かに置き換えられます。
+       この場合、値のない行を正確に知りたい場合は、ヒストグラムをブラウズして調べることができます。
+    1. バイナリ特徴量である、isnull項目が有益
+       一般に、特徴量の有用性を低下させる可能性があるため、特徴量生成前に欠損値を置き換えることは避けてください。
+    1. そして最終的に、Xgboostは数字を直接扱うことができず、時にはスコアをより良く変えることができます。
 
 # Feature extraction from text and images
 ## Bag of words
 - テキストや画像を使ったコンペの紹介
-- テキストの特徴量抽出
-    - ![image.png](https://qiita-image-store.s3.amazonaws.com/0/177815/a80f2a54-e90f-d1cd-31dd-ab8f4b4efad8.png)
-    - bags of words
-        - sklearn.feature_extraction.text.CountVectorizer
-        - TF（行内の合計が1になるように正規化）
-            - ![image.png](https://qiita-image-store.s3.amazonaws.com/0/177815/15104f54-4d2d-e3a1-7ef2-4099f7341999.png)
-            - ![image.png](https://qiita-image-store.s3.amazonaws.com/0/177815/64aeeefe-8ca6-8d89-c64a-4aa181efd315.png)
-        - IDF
-            - ![image.png](https://qiita-image-store.s3.amazonaws.com/0/177815/93bda6d1-069a-92c9-900b-752b3024569b.png)
-            - sklearn.feature_extraction.text.TFidfVectorizer
-            - ![image.png](https://qiita-image-store.s3.amazonaws.com/0/177815/ce3a1db4-89ff-39ca-47b5-30d9e7a49e05.png)
-        - N-grams
-            - ![image.png](https://qiita-image-store.s3.amazonaws.com/0/177815/9d237b1a-4f07-a5ab-a044-44aa66defc62.png)
-            - sklearn.feature_extraction.text.CountVectorizer:Ngram_range,analizer
-        - 小文字化
-            - sklearn configulizer
-        - レマティゼーション(同一意味を一つの表現にする)
-            - democracy, democratic, and democratization -> democracy
-        - ステミング(同一文字を抜き出す)
-            - democracy, democratic, and democratization -> democr
-        - ストップワード
-            - 前置詞のようにあまり意味のない単語
-            - sklearn.feature_extraction.text.CountVectorizer:max_df
-                - 単語の閾値
+- テキストの特徴量抽出  
+  ![image.png](https://qiita-image-store.s3.amazonaws.com/0/177815/a80f2a54-e90f-d1cd-31dd-ab8f4b4efad8.png)
+    - bags of words  
+      [sklearn.feature_extraction.text.CountVectorizer](http://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.CountVectorizer.html)  
+        - TF（行内の合計が1になるように正規化）  
+          ![image.png](https://qiita-image-store.s3.amazonaws.com/0/177815/15104f54-4d2d-e3a1-7ef2-4099f7341999.png)  
+          ![image.png](https://qiita-image-store.s3.amazonaws.com/0/177815/64aeeefe-8ca6-8d89-c64a-4aa181efd315.png)  
+        - IDF  
+          ![image.png](https://qiita-image-store.s3.amazonaws.com/0/177815/93bda6d1-069a-92c9-900b-752b3024569b.png)  
+          [sklearn.feature_extraction.text.TFidfVectorizer](http://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.TfidfVectorizer.html)  
+          ![image.png](https://qiita-image-store.s3.amazonaws.com/0/177815/ce3a1db4-89ff-39ca-47b5-30d9e7a49e05.png)  
+        - N-grams  
+          ![image.png](https://qiita-image-store.s3.amazonaws.com/0/177815/9d237b1a-4f07-a5ab-a044-44aa66defc62.png)  
+          [sklearn.feature_extraction.text.CountVectorizer:Ngram_range,analizer](http://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.CountVectorizer.html)
+        - 小文字化  
+          sklearn configulizer
+        - レマティゼーション(同一意味を一つの表現にする)  
+          democracy, democratic, and democratization -> democracy  
+        - ステミング(同一文字を抜き出す)  
+          democracy, democratic, and democratization -> democr  
+        - ストップワード  
+          前置詞のようにあまり意味のない単語  
+          [sklearn.feature_extraction.text.CountVectorizer](http://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.CountVectorizer.html):max_df
+          - 単語の閾値
 - まとめ
-    - テキスト前処理。
-        -  小文字、ステミング、字形化を適用するか、ストップワードを削除することができます。
-    -  前処理の後、bag of wordsアプローチを使用
+    - テキスト前処理  
+      小文字、ステミング、字形化を適用するか、ストップワードを削除することができます
+    - 前処理の後、bag of wordsアプローチを使用  
         - 各行がテキストを表す行列を取得し、各列は固有の単語を表すことができます。
         -  Ngramsの語彙アプローチと、いくつかの連続した単語や文字のグループの新しい列を使用することもできます。
         -  最終的には、TFiDFを使用してこれらのメトリクスを後処理するときに役立ちます。
-    -  さて、次に、抽出された特徴量を基本データフレームに追加するか、依存モデルを作成してトリッキーな特徴量を作成することができます。
+    - さて、次に、抽出された特徴量を基本データフレームに追加するか、  
+      依存モデルを作成してトリッキーな特徴量を作成することができます。
    
 ## word2vec, CN
 - word2vec
     - 単語を数百次元のベクトルとして表現する。
-    - 学習に時間がかかる。ネットでモデルが存在するので使うとよい。
-    - ![image.png](https://qiita-image-store.s3.amazonaws.com/0/177815/946cd7c1-9c1e-4300-79bd-1d294962b766.png)
-    - ![image.png](https://qiita-image-store.s3.amazonaws.com/0/177815/c1966c31-4439-5b13-c013-07a65c3e39b8.png)
-        - 両方のアプローチを確認し、ベストを選択するようにした方が良い。
-- BoW and w2v
-    - ![image.png](https://qiita-image-store.s3.amazonaws.com/0/177815/cde5b4d0-c193-7a0c-6992-80d5c36fb4e2.png)
+    - 学習に時間がかかる。ネットでモデルが存在するので使うとよい。  
+      ![image.png](https://qiita-image-store.s3.amazonaws.com/0/177815/946cd7c1-9c1e-4300-79bd-1d294962b766.png)  
+      ![image.png](https://qiita-image-store.s3.amazonaws.com/0/177815/c1966c31-4439-5b13-c013-07a65c3e39b8.png)  
+      両方のアプローチを確認し、ベストを選択するようにした方が良い。
+- BoW and w2v  
+  ![image.png](https://qiita-image-store.s3.amazonaws.com/0/177815/cde5b4d0-c193-7a0c-6992-80d5c36fb4e2.png)  
 - CNN
     - ファインチューニング
     - データ増強
         - 回転
 - まとめ
-    - 大きいベクトルとは何か？
-    - ![image.png](https://qiita-image-store.s3.amazonaws.com/0/177815/9a61cea2-2cbc-e2e3-015b-9ce7228e5a90.png)
+    - 大きいベクトルとは何か？  
+      ![image.png](https://qiita-image-store.s3.amazonaws.com/0/177815/9a61cea2-2cbc-e2e3-015b-9ce7228e5a90.png)  
 
 # Final project
 - 最終プロジェクトの概要
