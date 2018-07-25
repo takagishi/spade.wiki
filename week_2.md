@@ -4,6 +4,8 @@
 - データを調べてゴールデンフィーチャーを見つける
 - さまざまなプロットやその他のデータ視覚化の調査と分析
 
+***
+
 ## Exploratory data analysis
 ### Exploratory data analysis(探索的データ分析)
 ### Building intuition about the data(データについての直観の構築)
@@ -90,3 +92,20 @@
 + [Biclustering algorithms for sorting corrplots](http://scikit-learn.org/stable/auto_examples/bicluster/plot_spectral_biclustering.html)
 
 ***
+
+## Validation(検証)
+### Validation and overfitting(検証と過学習)
+### Validation strategies(検証戦略)
+### Data splitting strategies(データ分割戦略)
+### Problems occurring during validation(検証時の問題)
+### 追加コンテンツ
+
+***
+
+## Data leakages（データリーク）
+### Basic data leaks（基本的なデータリーク）
+### Leaderboard probing and examples of rare data leaks（リーダーボードの探索と稀有なデータリークの例）
+### Expedia challenge（Expediaチャレンジ）
+### Data leakages（データリーク）
+### 追加コンテンツ
+### Final project advice
