@@ -91,6 +91,11 @@
 #### その他
 + [Biclustering algorithms for sorting corrplots](http://scikit-learn.org/stable/auto_examples/bicluster/plot_spectral_biclustering.html)
 
+### EDA example
+#### Springleaf competition EDA I
+#### Springleaf competition EDA II
+#### Numerai competition EDA
+
 ***
 
 ## Validation(検証)
