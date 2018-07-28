@@ -92,7 +92,16 @@
 + [Biclustering algorithms for sorting corrplots](http://scikit-learn.org/stable/auto_examples/bicluster/plot_spectral_biclustering.html)
 
 ### EDA example
+かつでkaggleで開催されたコンペティションを通して事例をみる  
+DMの応答予測  
 #### Springleaf competition EDA I
++ DataFrameのshapeと実際の値を確認
++ IDフィールドが学習用・研修用で重複しないように見える  
+それぞれランダムにサンプリングしたように見える
++ Nanの数を列および行で確認する
++ 1種類しか値を持たない特徴量を削除
++ Nan値を保管して同じ内容の列を削除
++ クリーニング後のデータは書き出しておくと後が楽
 #### Springleaf competition EDA II
 #### Numerai competition EDA
 
