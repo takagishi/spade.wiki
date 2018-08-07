@@ -134,4 +134,6 @@ DMの応答予測
 ### Expedia challenge（Expediaチャレンジ）
 ### Data leakages（データリーク）
 ### 追加コンテンツ
++ [Perfect score script by Oleg Trott](https://www.kaggle.com/olegtrott/the-perfect-score-script)  リーダーボードの検証に使用
++ [Page about data leakages on Kaggle](https://www.kaggle.com/docs/competitions#leakage)
 ### Final project advice
