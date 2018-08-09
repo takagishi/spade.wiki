@@ -162,7 +162,10 @@ DMの応答予測
   ID  
   行順  
 
-### Leaderboard probing and examples of rare data leaks（リーダーボードの探索と稀有なデータリークの例）
+### Leaderboard probing and examples of rare data leaks（リーダーボードの探索と稀有なデータリークの例）  
++ リーダーボード探索とは何か  
+  1. 行を少しずつ変えながら投稿し、そのスコアの変動から回答を導く  
+  1.     
 ### Expedia challenge（Expediaチャレンジ）
 ### Data leakages（データリーク）
 ### 追加コンテンツ
