@@ -130,6 +130,14 @@ DMの応答予測
 
 ## Data leakages（データリーク）
 ### Basic data leaks（基本的なデータリーク）
++ データリークとは何か
+予期せぬデータの混入によって、予測が非現実的な精度をだす。
++ どんなデータリークがあるか
+時系列データ：未来データからの予測
+メタデータ
+ID
+行順
+
 ### Leaderboard probing and examples of rare data leaks（リーダーボードの探索と稀有なデータリークの例）
 ### Expedia challenge（Expediaチャレンジ）
 ### Data leakages（データリーク）
