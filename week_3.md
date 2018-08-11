@@ -1,10 +1,10 @@
 # Metrics optimization
 ## 学習目標
-- Describe the role of correct metric optimization method in a competition
-- Analyze new metrics
-- Create constant baselines
-- Recall the most important classification and regression metrics
-- Describe what libraries can be used to optimize a particular metric
+- competitionにおける正しい指標の最適化方法の役割を説明する
+- 新しい指標を分析する
+- 一定のベースラインを作成する
+- 最も重要な分類と回帰の指標を思い出す
+- 特定の指標を最適化するために使用できるライブラリを説明する
 ## Motivation
 ## Regression metrics review I
 ## Constants for MSE and MAE
