@@ -20,10 +20,11 @@
 
 <img src="https://latex.codecogs.com/gif.latex?MSE=\frac{1}{N}\left\{(y_1-\hat{y}_1)^2&plus;(y_2-\hat{y}_2)^2&plus;\begin{align*}...\end{align*}&plus;(y_N-\hat{y}_N)^2\right\}=\frac{\sum&space;_{i=1}^{N}(y_i-\hat{y}_i)^2}{N}" /><br><br>
 
-RMSEとR_squaredというMSEに関連した指標がある。
+MSEに関連した指標として、RMSEとR_squaredという指標がある。
 - RMSE: Root Mean Square Error
 - <img src="https://latex.codecogs.com/gif.latex?RMSE&space;=&space;\sqrt{MSE}" />
 - エラーのスケールを実測値のスケールと同じにするために平方根が使われる。
+- R_squared: 
 
 RMSEとMSEの似ている点と異なる点は？
 - 最小化の点で似ている。MSEが最小化出来ていればRMSEも最小化出来ており、その逆もまた然り。
