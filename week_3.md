@@ -36,7 +36,7 @@ RMSEとMSEの似ている点と異なる点は？
 - MAEは金融で広く使用されている。10ドルの誤差を考えた場合、MAEは誤差5ドルの2倍だが、MSEは誤差5ドルの4倍悪い。<br><br>
 
 我々は最初に二乗誤差を議論し、それに対する最良の定数が平均実測値であることに気づいた。<br>
-→ Root Mean Square Error、RMSE、およびR_squaredは、最適化の観点からMSEと非常によく似ている。<br>
+→ Root Mean Square Error、RMSE、およびR_squaredは、最適化の観点からMSEとよく似てる。<br>
 → Mean Absolute Error、およびMSEよりMAEの使用を好む人々がいることも説明した。<br>
 
 ## Constants for MSE and MAE
