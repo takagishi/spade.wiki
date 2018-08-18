@@ -97,7 +97,7 @@ RMSEとMSEの似ている点と異なる点は？
   * pe…予測値の順序をシャッフルしたもので計算したAccuracyの平均値。
   * その他サイトの分かりやすい説明
     * 実測値と予測値の一致が偶然生じる確率を考慮し、それを除外して、さらに厳しく判断結果の信頼性を問うというものである。
-    * http://www.ipc.hokusei.ac.jp/~z00105/wiki_res/wiki.cgi?%A5%B3%A1%BC%A5%A8%A5%F3%A4%CE%A5%AB%A5%C3%A5%D1%A1%CA%B7%B8%BF%F4%A1%CB
+    * https://goo.gl/nxL2NZ
   * 別の式
 * weighted Cohen's Kappa
   * 式
