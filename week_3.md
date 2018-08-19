@@ -78,10 +78,10 @@ competitionでは、指標値は固定されており、モデルとcompetitors�
 
 <img src="https://latex.codecogs.com/gif.latex?MSE=\frac{1}{N}\left\{(y_1-\hat{y}_1)^2&plus;(y_2-\hat{y}_2)^2&plus;\begin{align*}...\end{align*}&plus;(y_N-\hat{y}_N)^2\right\}=\frac{\sum&space;_{i=1}^{N}(y_i-\hat{y}_i)^2}{N}" /><br><br>
 
-![](https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_image007.png)
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_image007.png)  
 エラー曲線(MSEの曲線)は放物線のようになる。  
 ここで、最も単純なベースラインモデル <img src="https://latex.codecogs.com/gif.latex?\hat{y}&space;=&space;\alpha"/> を考える。  
-<img src="https://latex.codecogs.com/gif.latex?\alpha"/> は定数し、常に一定値を予測するものとする。  
+<img src="https://latex.codecogs.com/gif.latex?\alpha"/> は定数とし、常に一定値を予測するものとする。  
 この時、最適な定数は何か？  
 ⇒ データ集合の平均二乗誤差(MSE)を最小にする定数は何か？  
 ⇒ その定数に関する総誤差の微分をゼロにした方程式から求める方法が簡単である。  
@@ -102,6 +102,28 @@ RMSEとMSEの似ている点と異なる点は？
 - MSEほどひどいエラーではないこと。
 - MSEのように外れ値に敏感ではない。(外れ値の影響を受けにくい)
 - MAEは金融で広く使用されている。10ドルの誤差を考えた場合、MAEは誤差5ドルの2倍だが、MSEは誤差5ドルの4倍悪い。<br><br>
+
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_image011.png)  
+MAEにはどのような定数が最適か？  
+⇒ 中央値である。  
+⇒ ここで、MAEはMSEよりも頑強であることが分かる。つまり、MAEは外れ値の影響を受けない。  
+⇒ 実際、MSEの最適定数は約11であり、MAEの最適値は8である。値8は、はるかに良い予測のように見える。  
+
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_image012.png)  
+MAEについてのもう一つの重要なことは、予測に関する勾配である。  
+⇒ グリッドの端はステップ関数であり、予測値が実績値よりも小さい場合は-1、大きい場合は+1をとる。  
+⇒ 予測値が実績値に等しいとき、勾配を評価することができないので、予測が完全であるときに勾配が定義されない。  
+⇒ 定義されないならば、正確にはMAEは微分可能ではない。(実際には、予測値が実績値を完全に測定した際の指標値である)  
+⇒ 仮にそうだとしても、予測値が実績値に等しい場合はゼロを返し、それ以外の場合は勾配(1次導関数)を返せばよい。  
+⇒ また、2次導関数は任意の点でゼロであり、点0では定義されていないことも分かっている。  
+
+MAEはMSEよりも頑強であると述べた。  
+⇒ 異常値にはそれほど敏感ではありません(影響を受けにくい)が、MAEを使用する方が常に良いことを意味するものではない。  
+⇒ 外れ値は、通常、間違いや測定誤差などがあるが、同様に自然発生である可能性もある。  
+⇒ 異常と見える値がまれにしか存在しえないという意味で正常であると考える場合、それを無視する指標を使用してはならない。  
+⇒ この場合、MSEを使用するべきである。
+⇒ そうでなく、間違いによる本当の異常値であるならば、MAEを使うべきである。  
+
 
 我々は最初に二乗誤差を議論し、それに対する最良の定数が平均実測値であることに気づいた。<br>
 → Root Mean Square Error、RMSE、およびR_squaredは、最適化の観点からMSEとよく似てる。<br>
