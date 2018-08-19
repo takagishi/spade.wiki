@@ -78,11 +78,20 @@ competitionでは、指標値は固定されており、モデルとcompetitors�
 
 <img src="https://latex.codecogs.com/gif.latex?MSE=\frac{1}{N}\left\{(y_1-\hat{y}_1)^2&plus;(y_2-\hat{y}_2)^2&plus;\begin{align*}...\end{align*}&plus;(y_N-\hat{y}_N)^2\right\}=\frac{\sum&space;_{i=1}^{N}(y_i-\hat{y}_i)^2}{N}" /><br><br>
 
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_image007.png)
+エラー曲線(MSEの曲線)は放物線のようになる。  
+ここで、最も単純なベースラインモデル <img src="https://latex.codecogs.com/gif.latex?\hat{y}&space;=&space;\alpha"/> を考える。  
+<img src="https://latex.codecogs.com/gif.latex?\alpha"/> は定数し、常に一定値を予測するものとする。  
+この時、最適な定数は何か？  
+⇒ データ集合の平均二乗誤差(MSE)を最小にする定数は何か？  
+⇒ その定数に関する総誤差の微分をゼロにした方程式から求める方法が簡単である。  
+⇒ 最良の定数は平均値である。  
+
 MSEに関連した指標として、RMSEとR_squaredという指標がある。
 - RMSE: Root Mean Square Error
 - <img src="https://latex.codecogs.com/gif.latex?RMSE&space;=&space;\sqrt{MSE}" />
 - エラーのスケールを実測値のスケールと同じにするために平方根が使われる。
-- R_squared: 
+- R_squared: ・・・
 
 RMSEとMSEの似ている点と異なる点は？
 - 最小化の点で似ている。MSEが最小化出来ていればRMSEも最小化出来ており、その逆もまた然り。
