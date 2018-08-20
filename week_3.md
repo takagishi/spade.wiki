@@ -158,7 +158,7 @@ MAEはMSEよりも頑強であると述べた。
   * <img src="https://latex.codecogs.com/gif.latex?\hat{y}" />は、オブジェクトがクラス1に属する確率であると仮定する。
 * ・Multiclass:
   * i番目の<img src="https://latex.codecogs.com/gif.latex?\hat{y}" />はサイズ<img src="https://latex.codecogs.com/gif.latex?L" />のベクトルであり、その合計は1になる。要素は各クラスに属する確率を示す。
-  * 実用上では、LogLossの値は、0<=LogLoss<=1ではなく、0<LogLoss<1となるように式が組まれる。
+  * 実用上では、LogLossの値は、0<=LogLoss<=1ではなく、0<LogLoss<1となるように定式化される。
   * LogLossは完全な間違いに大きいペナルティを与える。小さな間違いは許容するが、間違いが大きくなるになるにつれてよりシビアになる。
 * Logarithmic loss で最高精度となる場合の定数は？
   * データセットに含むクラスの割合と同じベクトル。
