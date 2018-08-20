@@ -132,27 +132,32 @@ MAEはMSEよりも頑強であると述べた。
 ## Constants for MSE and MAE
 ## Regression metrics review II
 さらに3つの指標について議論する。
-1. (R)MSPE 
-- (Root)Mean Square Percentage Error
-- 重み付きのMSE
-- <img src="https://latex.codecogs.com/gif.latex?MSPE&space;=&space;\frac{100}{N}\sum_{i=1}^{N}(\frac{y_i-\hat{y}_i}{y_i})^2"/>
-- (MSEがそうであったように)最良の定数は平均値である。
+1. (R)MSPE<br>
+- (Root)Mean Square Percentage Error<br>
+- 重み付きのMSE<br>
+- <img src="https://latex.codecogs.com/gif.latex?MSPE&space;=&space;\frac{100}{N}\sum_{i=1}^{N}(\frac{y_i-\hat{y}_i}{y_i})^2"/><br>
+- (MSEがそうであったように)最良の定数は平均値である<br>
 
-2. MAPE
-- Mean Absolute Percentage Error
-- 重み付きのMAE
-- <img src="https://latex.codecogs.com/gif.latex?MSPE&space;=&space;\frac{100}{N}\sum_{i=1}^{N}|\frac{y_i-\hat{y}_i}{y_i}|"/>
-- (MAEがそうであったように)最良の定数は中央値である。
+2. MAPE<br>
+- Mean Absolute Percentage Error<br>
+- 重み付きのMAE<br>
+- <img src="https://latex.codecogs.com/gif.latex?MSPE&space;=&space;\frac{100}{N}\sum_{i=1}^{N}|\frac{y_i-\hat{y}_i}{y_i}|"/><br>
+- (MAEがそうであったように)最良の定数は中央値である<br>
 
-3. (R)MSLE
-- Root Mean Square Logarithmic Error
-- 対数空間上のMSE
+3. (R)MSLE<br>
+- Root Mean Square Logarithmic Error<br>
+- 対数空間上のMSE<br>
+- MAEよりもよい指標だと考えられている  
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_image022.png)<br>
 
 
 MSEやMAEは絶対値(誤差)  
 ⇒ MSPE, MAPE, MSLEは相対値(誤差)  
 ⇒ 絶対誤差が予測対象値(目的変数の値)で除算される  
 
+MSEはデータ集合中の大きな値(ほぼ外れ値)の方へバイアスがかかる  
+⇒ 対してMAEはそれほどバイアスがかからない  
+⇒ MSPE, MAPEはより小さい予測対象値にバイアスがかかる  
 
 
 ## A note about weighted median
