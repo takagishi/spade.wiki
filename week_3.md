@@ -121,7 +121,7 @@ MAEはMSEよりも頑強であると述べた。
 ⇒ 異常値にはそれほど敏感ではありません(影響を受けにくい)が、MAEを使用する方が常に良いことを意味するものではない。  
 ⇒ 外れ値は、通常、間違いや測定誤差などがあるが、同様に自然発生である可能性もある。  
 ⇒ 異常と見える値がまれにしか存在しえないという意味で正常であると考える場合、それを無視する指標を使用してはならない。  
-⇒ この場合、MSEを使用するべきである。
+⇒ この場合、MSEを使用するべきである。  
 ⇒ そうでなく、間違いによる本当の異常値であるならば、MAEを使うべきである。  
 
 
@@ -131,6 +131,30 @@ MAEはMSEよりも頑強であると述べた。
 
 ## Constants for MSE and MAE
 ## Regression metrics review II
+さらに3つの指標について議論する。
+1. (R)MSPE 
+- (Root)Mean Square Percentage Error
+- 重み付きのMSE
+- <img src="https://latex.codecogs.com/gif.latex?MSPE&space;=&space;\frac{100}{N}\sum_{i=1}^{N}(\frac{y_i-\hat{y}_i}{y_i})^2"/>
+- (MSEがそうであったように)最良の定数は平均値である。
+
+2. MAPE
+- Mean Absolute Percentage Error
+- 重み付きのMAE
+- <img src="https://latex.codecogs.com/gif.latex?MSPE&space;=&space;\frac{100}{N}\sum_{i=1}^{N}|\frac{y_i-\hat{y}_i}{y_i}|"/>
+- (MAEがそうであったように)最良の定数は中央値である。
+
+3. (R)MSLE
+- Root Mean Square Logarithmic Error
+- 対数空間上のMSE
+
+
+MSEやMAEは絶対値(誤差)  
+⇒ MSPE, MAPE, MSLEは相対値(誤差)  
+⇒ 絶対誤差が予測対象値(目的変数の値)で除算される  
+
+
+
 ## A note about weighted median
 ## Classification metrics review
 
