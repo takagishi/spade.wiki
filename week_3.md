@@ -163,7 +163,7 @@ MAEはMSEよりも頑強であると述べた。
 MSEの時と違う点は[sign関数(階段関数、ステップ関数)](https://en.wikipedia.org/wiki/Sign_function)を使うことです。ここでは、<br>
 <img src="https://latex.codecogs.com/gif.latex?g(\alpha)&space;=&space;\frac{1}{N}\sum_{i=1}^{N}sign(\alpha-y_i)" /><br>
 を定義して、<img src="https://latex.codecogs.com/gif.latex?g(\alpha)&space;=&space;0" />を満たす<img src="https://latex.codecogs.com/gif.latex?\alpha" />は中央値であることを、下図の具体例を使って示しています。<br>
-
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_image025.png)
 ## Regression metrics review II
 さらに3つの指標について議論する。
 1. (R)MSPE<br>
