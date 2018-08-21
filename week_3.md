@@ -321,6 +321,11 @@ MAPEの議論の時に、(MAPEを最小化する)最適な定数モデルは[重
 - RMSLEの最適化は、対数空間上でMSEを最適化することで実現できる(MSEを対数スケールで最適化することと同義)。<br>
 
 詳細はこちらのスライドで。。。<br>
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_image026.png)
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_image027.png)<br>
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_image028.png)
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_image029.png)<br>
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_image030.png)<br>
 
 
 ## Classification metrics optimization I
