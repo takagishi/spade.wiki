@@ -160,7 +160,7 @@ MAEはMSEよりも頑強であると述べた。
 次に、MAEについて説明する。  
 ポイントだけ記載しますと・・・<br>
 導き方はMSEの時と同様に、1階微分が値0であるという方程式を解くことで導くことができます。<br>
-MSEの時と違う点は[sign関数(階段関数、ステップ関数)](https://en.wikipedia.org/wiki/Sign_function)を使うことです。ここでは、<br>
+MSEの時と違う点は[sign関数(階段関数、ステップ関数)](https://en.wikipedia.org/wiki/Sign_function)を使うことです(1次関数の絶対値を1階微分するとsign関数になる、という性質を使う)。ここでは、<br>
 <img src="https://latex.codecogs.com/gif.latex?g(\alpha)&space;=&space;\frac{1}{N}\sum_{i=1}^{N}sign(\alpha-y_i)" /><br>
 を定義して、<img src="https://latex.codecogs.com/gif.latex?g(\alpha)&space;=&space;0" />を満たす<img src="https://latex.codecogs.com/gif.latex?\alpha" />は中央値であることを、下図の具体例を使って示しています。<br>
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_image025.png)
