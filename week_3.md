@@ -149,7 +149,11 @@ MAEはMSEよりも頑強であると述べた。
 まず、MSEについて説明する。  
 <img src="https://latex.codecogs.com/gif.latex?MSE(y,\hat{y})&space;=&space;\frac{1}{N}\sum_{i=1}^{N}(\hat{y}_i-y_i)^2" /><br>
 
-ここで、すべての予測値が常に同じ値;定数<img src="https://latex.codecogs.com/gif.latex?\alpha" />の場合、つまり<img src="https://latex.codecogs.com/gif.latex?\hat{y}&space;=&space;\alpha" />とした場合、
+ここで、すべての予測値が常に同じ値;定数<img src="https://latex.codecogs.com/gif.latex?\alpha" />の場合、つまり<img src="https://latex.codecogs.com/gif.latex?\hat{y}&space;=&space;\alpha" />とした場合に、MSEを最小化する定数<img src="https://latex.codecogs.com/gif.latex?\alpha" />の値は何か？ということを考える。すなわち、<br>
+
+<img src="https://latex.codecogs.com/gif.latex?\min_{\alpha}MSE(y,\hat{y})&space;=&space;\frac{1}{N}\sum_{i=1}^{N}(\alpha-y_i)^2" /><br>
+
+
 
 ## Regression metrics review II
 さらに3つの指標について議論する。
