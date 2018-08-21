@@ -153,7 +153,15 @@ MAEはMSEよりも頑強であると述べた。
 
 <img src="https://latex.codecogs.com/gif.latex?\min_{\alpha}f(\alpha)&space;=&space;\frac{1}{N}\sum_{i=1}^{N}(\alpha-y_i)^2" /><br>
 
+以下、(微分可能な連続関数だとか、局所解だとか細かいことは抜きにして)ポイントだけ記載しますと・・・<br>
+- <img src="https://latex.codecogs.com/gif.latex?f(\alpha)" />の1階微分が値0であるという方程式から<img src="https://latex.codecogs.com/gif.latex?(\alpha)" />が平均値であることを導くことができる。<br>
+- 2階微分が正値であることから、<img src="https://latex.codecogs.com/gif.latex?(\alpha)" />が平均値の時に、<img src="https://latex.codecogs.com/gif.latex?f(\alpha)" />が最小値をとることが云える。<br>
 
+次に、MAEについて説明する。  
+ポイントだけ記載しますと・・・<br>
+導き方はMSEの時と同様に、1階微分が値0であるという方程式を解くことで導くことができます。<br>
+MSEの時と違う点は[sign関数(階段関数、ステップ関数)](https://en.wikipedia.org/wiki/Sign_function)を使うことです。ここでは、<br>
+<img src="https://latex.codecogs.com/gif.latex?g(\alpha)&space;=&space;\frac{1}{N}\sum_{i=1}^{N}sign(\alpha-y_i)" />
 
 ## Regression metrics review II
 さらに3つの指標について議論する。
