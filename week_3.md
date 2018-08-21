@@ -221,9 +221,9 @@ MSEはデータ集合中の大きな値(ほぼ外れ値)の方へバイアスが
   * 上記式の分母を少し変更したもの。
   * <img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_cls_image08.jpg" width="550px">
   * pe…予測値の順序をシャッフルしたもので計算したAccuracyの平均値。
-    * その他サイトの分かりやすい説明
-      * 実測値と予測値の一致が偶然生じる確率を考慮し、それを除外して、さらに厳しく判断結果の信頼性を問うというものである。
-      * https://goo.gl/nxL2NZ
+  * その他サイトの分かりやすい説明
+    * 実測値と予測値の一致が偶然生じる確率を考慮し、それを除外して、さらに厳しく判断結果の信頼性を問うというものである。
+    * https://goo.gl/nxL2NZ
   * 誤差(error)が0の時に1を取り、誤差がベースライン誤差と等しい時に0になるため、下記のようにも表現が可能。
   * <img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_cls_image09.jpg" width="400px">
 * Weighted Cohen's Kappa
