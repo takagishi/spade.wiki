@@ -131,9 +131,15 @@ MAEはMSEよりも頑強であると述べた。
 
 ## Constants for MSE and MAE
 ここでは、  
-- なぜ平均値がMSEを最小化するのか？
-- なぜ中央値がMAEを最小化するのか？
+- なぜ予測対象値の平均値がMSEを最小化するのか？<br>
+- なぜ予測対象値の中央値がMAEを最小化するのか？<br>
 について説明する。  
+
+最初に記号を定義する。  
+- データ集合; <img src="https://latex.codecogs.com/gif.latex?{(x_i,y_i)}_{i=1}^{N}" /><br>
+- 特徴量 <img src="https://latex.codecogs.com/gif.latex?x_i" />、および相対する予測対象値 <img src="https://latex.codecogs.com/gif.latex?y_i" /> (いずれも実数値)<br>
+- N次元ベクトル <img src="https://latex.codecogs.com/gif.latex?y" />, <img src="https://latex.codecogs.com/gif.latex?\hat{y}" />はそれぞれ予測対象の実績値と予測値(要するにN個ずつの実績値と予測値)<br>
+とする。  
 
 ## Regression metrics review II
 さらに3つの指標について議論する。
