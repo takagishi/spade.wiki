@@ -130,6 +130,11 @@ MAEはMSEよりも頑強であると述べた。
 → Mean Absolute Error、およびMSEよりMAEの使用を好む人々がいることも説明した。<br>
 
 ## Constants for MSE and MAE
+ここでは、  
+- なぜ平均値がMSEを最小化するのか？
+- なぜ中央値がMAEを最小化するのか？
+について説明する。  
+
 ## Regression metrics review II
 さらに3つの指標について議論する。
 1. (R)MSPE<br>
