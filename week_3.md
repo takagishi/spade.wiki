@@ -195,6 +195,15 @@ MSEはデータ集合中の大きな値(ほぼ外れ値)の方へバイアスが
 
 
 ## A note about weighted median
+
+MAPEの議論の時に、(MAPEを最小化する)最適な定数モデルは[重み付き中央値](https://en.wikipedia.org/wiki/Weighted_median)であることを説明した。<br>
+この重みは各データ(各<img src="https://latex.codecogs.com/gif.latex?i" />)に対して以下の式、<br>
+<img src="https://latex.codecogs.com/gif.latex?w_i&space;=&space;\frac{\sum_{j=1}^{N}\frac{1}{x_j}}{x_i}" /><br>
+で定義される。<br>
+
+ここでは、この重み付き中央値の計算方法を、具体的なpythonコードを使って説明する。<br>
+[※pythonコードへのリンク](https://hub.coursera-notebooks.org/user/xwwulwrekphbvlnfkioyik/notebooks/Reading%20materials/Metrics_video3_weighted_median.ipynb)(すぐ実行できるので、各自で体感してみましょう)
+
 ## Classification metrics review
 
 <img src="https://latex.codecogs.com/gif.latex?N" />はデータのサンプル数、<img src="https://latex.codecogs.com/gif.latex?L" />はクラス数、<img src="https://latex.codecogs.com/gif.latex?y" />は実測値、<img src="https://latex.codecogs.com/gif.latex?\hat{y}" />はモデルの予測値とする。
