@@ -91,7 +91,12 @@ MSEに関連した指標として、RMSEとR_squaredという指標がある。
 - RMSE: Root Mean Square Error
 - <img src="https://latex.codecogs.com/gif.latex?RMSE&space;=&space;\sqrt{MSE}" />
 - エラーのスケールを実測値のスケールと同じにするために平方根が使われる。
-- R_squared: ・・・
+- R_squared:<br>
+<img src="https://latex.codecogs.com/gif.latex?R_{squared}&space;=&space;1-\frac{MSE}{\frac{1}{N}\sum_{i=1}^{N}(y_i-\bar{y})^2}" /><br>
+(<img src="https://latex.codecogs.com/gif.latex?\bar{y}" />は平均値)<br>
+MSEが値0(つまり誤差がない最高性能のモデル)の場合、値1をとる。<br>
+定数モデルで定数=平均値とした場合、値0をとる。<br>
+理にかなった(reasonableな)予測モデルであれば、0～1の値をとる。(マイナス値になった場合は定数モデルより性能の悪いモデル)<br>
 
 RMSEとMSEの似ている点と異なる点は？
 - 最小化の点で似ている。MSEが最小化出来ていればRMSEも最小化出来ており、その逆もまた然り。
