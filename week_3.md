@@ -141,6 +141,11 @@ MAEはMSEよりも頑強であると述べた。
 - N次元ベクトル <img src="https://latex.codecogs.com/gif.latex?y" />, <img src="https://latex.codecogs.com/gif.latex?\hat{y}" />はそれぞれ予測対象の実績値と予測値(要するにN個ずつの実績値と予測値)<br>
 とする。  
 
+まず、MSEについて説明する。  
+<img src="https://latex.codecogs.com/gif.latex?MSE(y,\hat{y})&space;=&space;\frac{1}{N}\sum_{i=1}^{N}(\hat{y}_i-y_i)^2" /><br>
+
+ここで、すべての予測値が常に同じ値;定数<img src="https://latex.codecogs.com/gif.latex?\alpha" />の場合、つまり<img src="https://latex.codecogs.com/gif.latex?\hat{y}&space;=&space;\alpha" />とした場合、
+
 ## Regression metrics review II
 さらに3つの指標について議論する。
 1. (R)MSPE<br>
