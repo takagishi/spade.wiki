@@ -450,3 +450,5 @@ MAPEの議論の時に、(MAPEを最小化する)最適な定数モデルは[重
 ### Extensions and generalizations
 ### Mean encoding implementations notebook
 ### Final project advice #3
+- 先週(week_2)のアドバイスのようないくつかのラグベース(lag-based;前月値といった時間差の値)の特徴量を作成し、それらを勾配ブースティング系の決定木モデルに食わせると、かなり良い得点を得ることができる
+- 商品アイテム/ショップのごとのラグの他に、総店舗数や商品販売総数(本質的には平均エンコード)の遅れた値(lagged values)を追加することができる。そのすべてが新しい情報となるだろう
