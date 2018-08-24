@@ -214,3 +214,10 @@ public leaderboardにデータが少ない？
 + [Perfect score script by Oleg Trott](https://www.kaggle.com/olegtrott/the-perfect-score-script)  リーダーボードの検証に使用
 + [Page about data leakages on Kaggle](https://www.kaggle.com/docs/competitions#leakage)
 ### Final project advice
+- 良い練習としては、previous_value_benchmarkを再現すること
+- 名前が示すとおり、各ショップ/商品ペアのこのベンチマークでは、予測は前月の月間売上(つまり2015年10月)である
+- このスコアを再現する上で最も重要なステップは、日単位のデータを正しく集計し、毎月の売上データフレームを構築すること
+- 遅れた値(前月の月間売上)を取得し、NaN(欠損値)を0で埋め、値を[0,20]の範囲にクリップする必要がある
+- 正しく実行すれば、リーダーボード上で正確に1.16777になるだろう
+- このような特徴量を生成することは、より複雑なモデルには必要不可欠
+- いくつかのモデルに決めたら、予測値を[0,20]の範囲にクリップすることを忘れてはいけない。それは大きな違いになる
