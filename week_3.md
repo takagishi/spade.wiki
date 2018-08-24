@@ -439,7 +439,7 @@ MAPEの議論の時に、(MAPEを最小化する)最適な定数モデルは[重
 
 ***
 
-# Advanced Feature Engineering
+# Advanced Feature Engineering I
 ## 学習目標
 - Regularize mean encodings
 - Extend mean encodings
