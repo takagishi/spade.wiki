@@ -25,7 +25,7 @@
 
 # Advanced feature engineering II
 ## 学習目標
-- 特徴抽出のためのmatrix factorization technique(行列分解法？次元削減のテクニック)を理解する
+- 特徴抽出のためのmatrix factorization technique(直訳だと行列分解？次元削減のことらしい)のテクニックを理解する
 - tSNEに基づいて特徴量を作成する
 - 特徴量の交互作用(interaction)の概念を説明する
 - 統計量や最近傍に基づいて新しい特徴量を作成する
