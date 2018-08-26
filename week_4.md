@@ -14,6 +14,34 @@
 
 ## Tips and tricks
 ### Practical guide
+**competitionに参加したいときは…**  
+⇒ 目標を定義し、参加することで得られるものを見積もることが大事  
+  
+  
+**興味深い問題についてもっと知りたい場合は…**  
+⇒ フォーラムで幅広い議論をすることができる  
+  
+例えば、データサイエンスに興味がある場合は…  
+
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_Practicalguide001.png)  
+医学への応用において、データサイエンスボウル2017で肺がんを予測することができる  
+  
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_Practicalguide002.png)  
+メルボルン大学の発作予測のcompetitionでは、長期のヒト脳波記録の発作を予測することができる  
+  
+  
+**新しいソフトウェアツールを知りたい場合…**  
+⇒ 必要なチュートリアルがcompetitionにある場合がある  
+  
+例えば、ニューラルネットワークライブラリを学習したいとする…  
+
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_Practicalguide003.png)  
+ザ・ネイチャー・コンサーヴァンシー(the nature conservancy)が提供しているような画像を使ったcompetitionや、モニタリングのcompetition(?)を選ぶことができる  
+
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_Practicalguide004.png)  
+ザ・プラネット(the planet)では、宇宙(写真)からアマゾン(流域)を理解することができる  
+
+
 ### KazAnova's competition pipeline, part 1
 ### KazAnova's competition pipeline, part 2
 ### How to use macros in Jupyter
