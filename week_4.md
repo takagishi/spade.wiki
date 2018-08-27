@@ -40,8 +40,15 @@
 
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_Practicalguide004.png)  
 ザ・プラネット(the planet)では、宇宙(写真)からアマゾン(流域)を理解することができる  
-
-
+  
+**メダルハンターになりたいなら…**  
+⇒ 参加者が何回提出したかを確認すると良いかもしれない  
+⇒ 誰かが100回を超える提出をしている場合、分かりやすい問題の明確な兆候である可能性があるか、または  
+　 検証データではスコア良いが提出データのスコアは悪い、といった検証データでの難しさがあるやもしれない  
+⇒ トップに提出回数が少ない人がいる場合は、通常、非自明なアプローチが必要であることを意味している。  
+⇒ リーダーボードが主に1人の参加者しか持たないチームで構成されている場合は、良いチームを集めれば十分なチャンスがある。  
+  
+  
 ### KazAnova's competition pipeline, part 1
 ### KazAnova's competition pipeline, part 2
 ### How to use macros in Jupyter
