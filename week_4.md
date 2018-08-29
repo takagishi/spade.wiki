@@ -12,12 +12,14 @@
 max_depth、min_samples_leaf等がある。以下の例は「max_depth」
 
 * パラメーターなし（デフォルト）
-`from sklearn.tree import DecisionTreeClassifier`
-`clf_dt = DecisionTreeClassifier().fit(X,Y)`
+from sklearn.tree import DecisionTreeClassifier
+
+clf_dt = DecisionTreeClassifier().fit(X,Y)
 
 * パラメーターあり
-`from sklearn.tree import DecisionTreeClassifier`
-`clf_dt = DecisionTreeClassifier(max_depth=3).fit(X,Y)`
+from sklearn.tree import DecisionTreeClassifier
+
+clf_dt = DecisionTreeClassifier(max_depth=3).fit(X,Y)
 
 
 ## Hyperparameter tuning
