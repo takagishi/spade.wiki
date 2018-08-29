@@ -11,6 +11,8 @@
 ### Hyperparameter tuning III
 ### Additional material and links
 
+↑ここまで嶋野担当です。テスト↑
+
 
 ## Tips and tricks
 ### Practical guide
