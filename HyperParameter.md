@@ -34,3 +34,55 @@ RandomForestClassifier()
 * verbose
 * warm_start
 * class_weight
+
+## Gradient Boosting Decision Tree
+GradientBoostingClassifier()
+
+* loss 
+* learning_rate 
+* n_estimators 
+* max_depth 
+* criterion 
+* min_samples_split
+* min_samples_leaf 
+* min_weight_fraction_leaf
+* subsample 
+* max_features
+* max_leaf_nodes 
+* min_impurity_split 
+* min_impurity_decrease 
+* init 
+* verbose 
+* warm_start 
+* random_state 
+* presort 
+
+[sklearn.ensemble.GradientBoostingClassifier](http://scikit-learn.org/stable/modules/generated/sklearn.ensemble.GradientBoostingClassifier.html)
+
+## XGB (eXtreme Gradient Boosting)
+XGBClassifier()
+XGBRegressor()
+1. 全体パラメーター
+* booster：実行するモデルのタイプをツリーモデルか線形モデルのどちらかを指定できる。
+* silent
+* nthread
+2. ブースターパラメータ
+* eta：学習率を調整できる。小さくすることで、モデルの頑健性を高めることができる。
+* min_child_weigh：子ノードにおいて観察されるデータの重み付けの合計値の最小の値で、過学習を避けるために用いられる。
+* max_depth：木の深さの最大値。高いと過学習しやすくなる。
+* max_leaf_nodes
+* gamma
+* max_delta_step
+* subsample
+* colsample_bytree：各木においてランダムに抽出される列の割合
+* colsample_bylevel
+* lambda
+* alpha
+* scale_pos_weight
+3. 学習タスクパラメータ
+* objective
+* eval_metric
+* seed
+
+
+
