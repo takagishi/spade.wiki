@@ -1,17 +1,63 @@
-# Hyperparameter Optimization（担当：嶋野）
+# Hyperparameter Optimization(shimano)
 ## 学習目標
 - 主要なモデルについて最も重要なハイパーパラメータをリストアップする。それらの影響を説明する
 - ハイパーパラメータチューニングの一般的なプロセスを理解する
 - それらの重要性に従い、ハイパーパラメータを整理する
 
-## Hyperparameter tuning
-### Hyperparameter tuning I
-### Hyperparameter tuning II
-### How to find sufficient `n_estimators` in Random Forest
-### Hyperparameter tuning III
-### Additional material and links
+### What is Hyper-Parameter
+ハイパーパラメーターとは、機械学習において、人間が調整しなければならないパラメーター
+わかりづらいが、モデル作成時のパラメーターを最適化しようという話
 
-↑ここまで嶋野担当です。テスト↑
+（例）決定木（Decision Tree）でのモデル作成
+max_depth、min_samples_leaf等がある。以下の例は「max_depth」
+
+・パラメーターなし（デフォルト）
+from sklearn.tree import DecisionTreeClassifier
+clf_dt = DecisionTreeClassifier().fit(X,Y)
+
+・パラメーターあり
+from sklearn.tree import DecisionTreeClassifier
+clf_dt = DecisionTreeClassifier(max_depth=3).fit(X,Y)
+
+
+## Hyperparameter tuning
+
+### Hyperparameter tuning I
+How do we tune Hyperparameter
+1.select the most influence parameters ・・・全てのパラメーターに対するチューニングは無理なので、影響あるパラメーターを選ぶ
+2.UnderStand, how exactly they influence the training
+3.Tune them ! (Manually / Automatically)
+
+ライブラリで自動チューニングできる（hyperopt、Scikit-optimize）
+
+### Hyperparameter tuning II
+Tree Based Model
+1.
+
+### How to find sufficient `n_estimators` in Random Forest
+
+### Hyperparameter tuning III
+Neural Net
+・Number of neurons per layer
+・Number of Layer
+・Optimizer -SGD + momentum
+            -Adam / Adadelta / Adagrad
+・BatchSize
+・Learning Rate
+・Regularization - L1 / L2 for weight
+                 - Dropout / DropConnect
+                 - Static DropConnect
+
+Linear Model
+・Scikit-learn - SVC / SVR
+               - LogisticRegression / Linear Regression + regularizer
+               - SGD Classifier / SGD Regressor
+・Regularization Parameter （C、alpha、lambda、・・・）
+・Regularization Type L1 / L2 / L1 + L2
+
+#Don't Spend much time
+
+### Additional material and links
 
 
 ## Tips and tricks
