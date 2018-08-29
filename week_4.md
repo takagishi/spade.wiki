@@ -27,6 +27,7 @@ How do we tune Hyperparameter
 3. Tune them ! (Manually / Automatically)
 
 全てのパラメーターに対するチューニングは無理なので、影響あるパラメーターを選ぶ
+
 ライブラリで自動チューニングできる（hyperopt、Scikit-optimize）
 
 ### Hyperparameter tuning II
@@ -53,7 +54,7 @@ Tree Based Model
 * Regularization Parameter （C、alpha、lambda、・・・）
 * Regularization Type L1 / L2 / L1 + L2
 
-#Don't Spend much time
+**Don't Spend much time**
 
 ### Additional material and links
 
