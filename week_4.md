@@ -11,11 +11,11 @@
 （例）決定木（Decision Tree）でのモデル作成
 max_depth、min_samples_leaf等がある。以下の例は「max_depth」
 
-・パラメーターなし（デフォルト）
+* パラメーターなし（デフォルト）
 `from sklearn.tree import DecisionTreeClassifier`
 `clf_dt = DecisionTreeClassifier().fit(X,Y)`
 
-・パラメーターあり
+* パラメーターあり
 `from sklearn.tree import DecisionTreeClassifier`
 `clf_dt = DecisionTreeClassifier(max_depth=3).fit(X,Y)`
 
