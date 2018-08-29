@@ -41,7 +41,7 @@ Tree Based Model
 ### How to find sufficient `n_estimators` in Random Forest
 
 ### Hyperparameter tuning III
-Neural Net
+**Neural Net**
 * Number of neurons per layer
 * Number of Layer
 * Optimizer -SGD + momentum  -Adam / Adadelta / Adagrad
@@ -51,12 +51,12 @@ Neural Net
                  - Dropout / DropConnect
                  - Static DropConnect
 
-Linear Model
-・Scikit-learn - SVC / SVR
-               - LogisticRegression / Linear Regression + regularizer
-               - SGD Classifier / SGD Regressor
-・Regularization Parameter （C、alpha、lambda、・・・）
-・Regularization Type L1 / L2 / L1 + L2
+**Linear Model**
+* Scikit-learn - SVC / SVR
+*                - LogisticRegression / Linear Regression + regularizer
+*                - SGD Classifier / SGD Regressor
+* Regularization Parameter （C、alpha、lambda、・・・）
+* Regularization Type L1 / L2 / L1 + L2
 
 #Don't Spend much time
 
