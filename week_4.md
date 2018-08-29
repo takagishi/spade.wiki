@@ -1,4 +1,4 @@
-# Hyperparameter Optimization
+# Hyperparameter Optimization（担当：嶋野）
 ## 学習目標
 - 主要なモデルについて最も重要なハイパーパラメータをリストアップする。それらの影響を説明する
 - ハイパーパラメータチューニングの一般的なプロセスを理解する
