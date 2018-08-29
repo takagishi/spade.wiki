@@ -24,9 +24,10 @@ clf_dt = DecisionTreeClassifier(max_depth=3).fit(X,Y)
 
 ### Hyperparameter tuning I
 How do we tune Hyperparameter
-1.select the most influence parameters
-2.UnderStand, how exactly they influence the training
-3.Tune them ! (Manually / Automatically)
+
+1. select the most influence parameters
+2. UnderStand, how exactly they influence the training
+3. Tune them ! (Manually / Automatically)
 
 全てのパラメーターに対するチューニングは無理なので、影響あるパラメーターを選ぶ
 ライブラリで自動チューニングできる（hyperopt、Scikit-optimize）
