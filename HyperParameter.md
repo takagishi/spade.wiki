@@ -35,6 +35,8 @@ RandomForestClassifier()
 * warm_start
 * class_weight
 
+[参考](https://data-science.gr.jp/implementation/iml_sklearn_random_forest.html)
+
 ## Gradient Boosting Decision Tree
 GradientBoostingClassifier()
 
