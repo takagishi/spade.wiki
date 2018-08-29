@@ -42,13 +42,12 @@ Tree Based Model
 
 ### Hyperparameter tuning III
 Neural Net
-・Number of neurons per layer
-・Number of Layer
-・Optimizer -SGD + momentum
-            -Adam / Adadelta / Adagrad
-・BatchSize
-・Learning Rate
-・Regularization - L1 / L2 for weight
+* Number of neurons per layer
+* Number of Layer
+* Optimizer -SGD + momentum  -Adam / Adadelta / Adagrad
+* BatchSize
+* Learning Rate
+* Regularization - L1 / L2 for weight
                  - Dropout / DropConnect
                  - Static DropConnect
 
