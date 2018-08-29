@@ -14,6 +14,8 @@ DecisionTreeClassifier()
 * class_weight=None, 
 * presort=False
 
+[sklearn.tree.DecisionTreeClassifier](http://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeClassifier.html)
+
 ## RandomForest 
 RandomForestClassifier() 
 * n_estimators
