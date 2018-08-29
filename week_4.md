@@ -13,7 +13,7 @@
 
 max_depth、min_samples_leaf等がある。以下の例は「max_depth」
 
-`clf_dt = DecisionTreeClassifier(max_depth=3).fit(X,Y)`
+`clf_dt = DecisionTreeClassifier(**max_depth=3**).fit(X,Y)`
 
 [（参考）決定木におけるハイパーパラメーターの調整（max_depth）](https://blog.amedama.jp/entry/2017/04/25/224406)
 
