@@ -53,8 +53,8 @@ Tree Based Model
 
 **Linear Model**
 * Scikit-learn - SVC / SVR
-*                - LogisticRegression / Linear Regression + regularizer
-*                - SGD Classifier / SGD Regressor
+- LogisticRegression / Linear Regression + regularizer
+- SGD Classifier / SGD Regressor
 * Regularization Parameter （C、alpha、lambda、・・・）
 * Regularization Type L1 / L2 / L1 + L2
 
