@@ -561,7 +561,7 @@ target(目的変数)から新たに特徴量を生成することには無数の
 
 # Regularization
 
-「mean encoding 」はそのまま、使用できないことが以前のビデオで分かったので、このビデオではRegularization(正則化)について学びます。
+「mean encoding」はそのまま、使用できないことが分かったので、このビデオではRegularization(正則化)について学びます。
 
 正則化は以下の4つの方法があります。
 
@@ -635,6 +635,72 @@ LOO(Leave-One-Out)を使用する際は注意が必要です。
 - 交差検証もしくは「Expanding mean」が実用的です。
 
 ### Extensions and generalizations
+
+ここでは「mean encoding」の一般化と拡張について学びます。
+
+多対多の関係をもつドメインに対して、どのようにエンコードすれば良いでしょうか？
+
+多対多の関係をもつドメインは非常に複雑で、「mean encoding」するための特別な方法が必要です。
+
+以下の例を見てみます。
+
+スマートフォンにインストールされているアプリに基づいたユーザーのバイナリ分類タスクについてです。。
+
+各ユーザーは複数のアプリを持つことができます。多対多の関係となります。
+
+<img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding012.png" width="550px">
+
+以下のように、各ユーザーとアプリケーションのペアの表に変換すると、「mean encoding」が可能となります。
+
+<img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding013.png" width="550px">
+
+
+時系列のないデータセットでは、すべてのルールを使用して、統計を計算する必要がありますが、
+時系列の場合は前日、前週などの平均を計算することができます。
+
+以下の例を見てみます。
+
+ユーザーがお金を使用しているカテゴリを予想します。
+
+2日間、2人のユーザー、3つの支出カテゴリがあります。
+
+例えば、ユーザーが前日に費やした総額などが使用できます。
+
+1日目にユーザー101は$6、ユーザー102は$3使用しています。
+
+これらの数値を使用して、2日目を予想できたりします。
+
+<img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding014.png" width="550px">
+
+
+
+<img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding015.png" width="550px">
+
+
+
+
+
+
+<img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding016.png" width="550px">
+
+
+
+最後に「mean encoding」のメリット、デメリットをまとめます。
+
+<メリット>
+
+- 「feature(カテゴリ変数)」をから新たな特徴量を生成することが可能です。
+
+- 特徴エンジニアリングの強力な基盤です。
+
+<デメリット>
+
+- 「target(目的変数)」が漏れに注意が必要です。妥当性の検証と不規則化に注意が必要です。
+
+- 特定のデータセットに対してのみ機能します。すべての競技会で使えるものではありません。
+
+
+
 ### Mean encoding implementations notebook
 ### Final project advice #3
 - 先週(week_2)のアドバイスのようないくつかのラグベース(lag-based;前月値といった時間差の値)の特徴量を作成し、それらを勾配ブースティング系の決定木モデルに食わせると、かなり良い得点を得ることができる
