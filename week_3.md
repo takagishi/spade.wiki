@@ -447,21 +447,31 @@ MAPEの議論の時に、(MAPEを最小化する)最適な定数モデルは[重
 ## Mean encodings
 ### Concept of mean encoding
 - このセクションでは「mean encoding」の概念を学びます。
+
 target(目的変数)を使用して、特徴量を生成します。
+
 以下の例を見てみます。
 
 <img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding001.png" width="550px">
 
-- 「feature(カテゴリ変数)」として、いくつかの都市(Moscow、Tver、Klin)があります。
-- 「feature(カテゴリ変数)」を数値にエンコードする必要があります。
-- 通常、「Label encoding」を使用します。
-- 都市を「Label encoding」して、数値化します。⇒「feature_label」
-- 例)
-- Moscow：1
-- Tver：2
-- Klin：3
+「feature(カテゴリ変数)」として、いくつかの都市(Moscow、Tver、Klin)があります。
+
+「feature(カテゴリ変数)」を数値にエンコードする必要があります。
+
+通常、「Label encoding」を使用します。
+
+都市を「Label encoding」して、数値化します。⇒「feature_label」
+
+例)
+
+Moscow：1
+
+Tver：2
+
+Klin：3
 
 次に「mean encoding」を使用してみます。⇒「feature_mean」
+
 ここでは、 「feature(カテゴリ変数)」 毎の確率を算出します。
 
 例)
@@ -477,43 +487,56 @@ Target(=1)の合計：2
 <img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding006.png" width="550px">
 
 (補足)
+
 - 「feature(カテゴリ変数)」…性別、職業、配偶者の有無など、一般に数や量で測れない変数。
 - 「target(目的変数)」…予測したい変数
 - 「Label encoding」…「feature(カテゴリ変数)」を数値化。
 - 「mean encoding」…「target(目的変数)」の値に応じて、「feature(カテゴリ変数)」を数値に変換。
 
 
-- 「Label encoding」と「mean encoding」の違いを見てみます。
-- <違い①>
-- class0とclass1でヒストグラムをプロットしてみます。
-- 「Label encoding」はランダムに並んでおり、 「target(目的変数)」と相関関係はありません。
-- 「mean encoding 」は、 class0とclass1を分類しやすくなる。
+「Label encoding」と「mean encoding」の違いを見てみます。
+
+<違い①>
+
+class0とclass1でヒストグラムをプロットしてみます。
+
+「Label encoding」はランダムに並んでおり、 「target(目的変数)」と相関関係はありません。
+
+「mean encoding 」は、 class0とclass1を分類しやすくなる。
 
 <img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding002.png" width="550px">
 
 <img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding003.png" width="550px">
 
 
-- <違い②>
-- 機械学習では決定木を用いることが多いが、「Label encoding」より「mean encoding」の方がより、より短い木で損失を少なくできます。
+<違い②>
+
+機械学習では決定木を用いることが多いが、「Label encoding」より「mean encoding」の方がより、より短い木で損失を少なくできます。
+
 <img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding004.png" width="550px">
 
-- このセクションではさらに、「mean encoding 」を構築する方法、検証方法、拡張機能を学びます。
-- target(目的変数)から新たに特徴量を生成することには無数の可能性があります。
-- モデルに大きな改善をもたらすこともあります。
+このセクションではさらに、「mean encoding 」を構築する方法、検証方法、拡張機能を学びます。
+
+target(目的変数)から新たに特徴量を生成することには無数の可能性があります。
+
+モデルに大きな改善をもたらすこともあります。
 
 
-- 次の例を見てみます。
+次の例を見てみます。
 
 <img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding005.png" width="550px">
-- 「Train」…学習データ
-- 「Validation」…検証用データ
+
+「Train」…学習データ
+
+「Validation」…検証用データ
 
 <学習データ>
-- 作成したモデルでテストデータを見ると木の深さを深くしていくほど(7→9→11)、件数を増やしていくほど、より正しい値(1.00)に収束していきます。
+
+作成したモデルでテストデータを見ると木の深さを深くしていくほど(7→9→11)、件数を増やしていくほど、より正しい値(1.00)に収束していきます。
 
 <検証用データ>
-- 作成したモデルで検証用データを見ると、木の深さ、件数に関らず、0.79付近に収束していきます。
+
+作成したモデルで検証用データを見ると、木の深さ、件数に関らず、0.79付近に収束していきます。
 
 ⇒「mean encoding」を使用するとこういった事象を回避してくれます。
 
@@ -521,15 +544,20 @@ Target(=1)の合計：2
 
 <img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding007.png" width="550px">
 
-- 学習データでは1.00に収束しており、完璧なモデルに見えるが、検証用データで試したところ、0.55に収束しています。
-- なぜ、こんな事象になっているか…。
+
+学習データでは1.00に収束しており、完璧なモデルに見えるが、検証用データで試したところ、0.55に収束しています。
+
+なぜ、こんな事象になっているか…。
 
 <img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding008.png" width="550px">
 
-- 実際のデータを見てみると、学習データの「target(目的変数)」はすべて0なのに対し、検証用データの 「target(目的変数)」 はすべて1である
-- これが原因で過学習(オーバーフィット)してしまっている。
 
-- 過学習の回避のために、正則化を次のセクションで学びます。
+実際のデータを見てみると、学習データの「target(目的変数)」はすべて0なのに対し、検証用データの 「target(目的変数)」 はすべて1である
+
+これが原因で過学習(オーバーフィット)してしまっている。
+
+過学習の回避のために、正則化を次のセクションで学びます。
+
 
 # Regularization
 
