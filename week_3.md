@@ -447,39 +447,39 @@ MAPEの議論の時に、(MAPEを最小化する)最適な定数モデルは[重
 ## Mean encodings
 ### Concept of mean encoding
 - このセクションでは「mean encoding」の概念を学びます。
-- target(目的変数)を使用して、特徴量を生成します。
-- 以下の例を見てみます。
+target(目的変数)を使用して、特徴量を生成します。
+以下の例を見てみます。
 
 <img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding001.png" width="550px">
 
-- 「feature(カテゴリ変数)」として、いくつかの都市(Moscow、Tver、Klin)があります。
-- 「feature(カテゴリ変数)」を数値にエンコードする必要があります。
-- 通常、「Label encoding」を使用します。
-- 都市を「Label encoding」して、数値化します。⇒「feature_label」
-- 例)
-- Moscow：1
-- Tver：2
-- Klin：3
-- 
-- 次に「mean encoding」を使用してみます。⇒「feature_mean」
-- ここでは、 「feature(カテゴリ変数)」 毎の確率を算出します。
-- 例)
-- Moscow：5
-- Target(=1)の合計：2
-- 2/5=0.4
-- 
-- ここでは「feature(カテゴリ変数)」 毎の確率を使用して、「mean encoding」しましたが、
-- 他にも方法(自然対数や、合計、差分など)があります。
+「feature(カテゴリ変数)」として、いくつかの都市(Moscow、Tver、Klin)があります。
+「feature(カテゴリ変数)」を数値にエンコードする必要があります。
+通常、「Label encoding」を使用します。
+都市を「Label encoding」して、数値化します。⇒「feature_label」
+例)
+Moscow：1
+Tver：2
+Klin：3
+
+次に「mean encoding」を使用してみます。⇒「feature_mean」
+ここでは、 「feature(カテゴリ変数)」 毎の確率を算出します。
+例)
+Moscow：5
+Target(=1)の合計：2
+2/5=0.4
+
+ここでは「feature(カテゴリ変数)」 毎の確率を使用して、「mean encoding」しましたが、
+他にも方法(自然対数や、合計、差分など)があります。
 - 
 - <img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding006.png" width="550px">
 - 
-- (補足)
+(補足)
 - 「feature(カテゴリ変数)」…性別、職業、配偶者の有無など、一般に数や量で測れない変数。
 - 「target(目的変数)」…予測したい変数
 - 「Label encoding」…「feature(カテゴリ変数)」を数値化。
 - 「mean encoding」…「target(目的変数)」の値に応じて、「feature(カテゴリ変数)」を数値に変換。
-- 
-- 
+
+
 - 「Label encoding」と「mean encoding」の違いを見てみます。
 - <違い①>
 - class0とclass1でヒストグラムをプロットしてみます。
@@ -498,23 +498,22 @@ MAPEの議論の時に、(MAPEを最小化する)最適な定数モデルは[重
 - このセクションではさらに、「mean encoding 」を構築する方法、検証方法、拡張機能を学びます。
 - target(目的変数)から新たに特徴量を生成することには無数の可能性があります。
 - モデルに大きな改善をもたらすこともあります。
-- 
-- 
+
+
 - 次の例を見てみます。
-- 
+
 - <img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding005.png" width="550px">
 - 「Train」…学習データ
 - 「Validation」…検証用データ
-- 
+
 - <学習データ>
 - 作成したモデルでテストデータを見ると木の深さを深くしていくほど(7→9→11)、件数を増やしていくほど、より正しい値(1.00)に収束していきます。
-- 
+
 - <検証用データ>
 - 作成したモデルで検証用データを見ると、木の深さ、件数に関らず、0.79付近に収束していきます。
-- 
+
 - ⇒「mean encoding」を使用するとこういった事象を回避してくれます。
-- 
-- 
+
 - 次の例を見てみます。
 - 
 - <img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding007.png" width="550px">
