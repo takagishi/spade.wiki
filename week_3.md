@@ -470,9 +470,9 @@ Target(=1)の合計：2
 
 ここでは「feature(カテゴリ変数)」 毎の確率を使用して、「mean encoding」しましたが、
 他にも方法(自然対数や、合計、差分など)があります。
-- 
-- <img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding006.png" width="550px">
-- 
+
+<img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding006.png" width="550px">
+
 (補足)
 - 「feature(カテゴリ変数)」…性別、職業、配偶者の有無など、一般に数や量で測れない変数。
 - 「target(目的変数)」…予測したい変数
@@ -481,20 +481,20 @@ Target(=1)の合計：2
 
 
 - 「Label encoding」と「mean encoding」の違いを見てみます。
-- <違い①>
+<違い①>
 - class0とclass1でヒストグラムをプロットしてみます。
 - 「Label encoding」はランダムに並んでおり、 「target(目的変数)」と相関関係はありません。
 - 「mean encoding 」は、 class0とclass1を分類しやすくなる。
 - 
-- <img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding002.png" width="550px">
-- 
-- <img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding003.png" width="550px">
-- 
-- 
-- <違い②>
+<img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding002.png" width="550px">
+
+<img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding003.png" width="550px">
+
+
+<違い②>
 - 機械学習では決定木を用いることが多いが、「Label encoding」より「mean encoding」の方がより、より短い木で損失を少なくできます。
-- <img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding004.png" width="550px">
-- 
+<img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding004.png" width="550px">
+
 - このセクションではさらに、「mean encoding 」を構築する方法、検証方法、拡張機能を学びます。
 - target(目的変数)から新たに特徴量を生成することには無数の可能性があります。
 - モデルに大きな改善をもたらすこともあります。
@@ -502,42 +502,42 @@ Target(=1)の合計：2
 
 - 次の例を見てみます。
 
-- <img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding005.png" width="550px">
+<img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding005.png" width="550px">
 - 「Train」…学習データ
 - 「Validation」…検証用データ
 
-- <学習データ>
+<学習データ>
 - 作成したモデルでテストデータを見ると木の深さを深くしていくほど(7→9→11)、件数を増やしていくほど、より正しい値(1.00)に収束していきます。
 
-- <検証用データ>
+<検証用データ>
 - 作成したモデルで検証用データを見ると、木の深さ、件数に関らず、0.79付近に収束していきます。
 
-- ⇒「mean encoding」を使用するとこういった事象を回避してくれます。
+⇒「mean encoding」を使用するとこういった事象を回避してくれます。
 
-- 次の例を見てみます。
-- 
-- <img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding007.png" width="550px">
-- 
+次の例を見てみます。
+
+<img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding007.png" width="550px">
+
 - 学習データでは1.00に収束しており、完璧なモデルに見えるが、検証用データで試したところ、0.55に収束しています。
 - なぜ、こんな事象になっているか…。
-- 
-- <img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding008.png" width="550px">
-- 
+
+<img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding008.png" width="550px">
+
 - 実際のデータを見てみると、学習データの「target(目的変数)」はすべて0なのに対し、検証用データの 「target(目的変数)」 はすべて1である
 - これが原因で過学習(オーバーフィット)してしまっている。
-- 
+
 - 過学習の回避のために、正則化を次のセクションで学びます。
-- 
+
 # Regularization
 
 - 「mean encoding 」はそのまま、使用できないことが以前のビデオで分かったので、このビデオではRegularization(正則化)について学びます。
 
 - 正則化は以下の4つの方法があります。
 
-- １．交差検証
-- ２．スムージング(平滑化)
-- ３．ノイズを加える
-- ４．Expanding mean
+１．交差検証
+２．スムージング(平滑化)
+３．ノイズを加える
+４．Expanding mean
 
 - それぞれ説明していきます。
 
@@ -546,14 +546,14 @@ Target(=1)の合計：2
 - データを4～5分割して、学習データと検証用データとして、評価します。
 - 各回で測定した精度の平均をとります。
 
-- <img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding009.png" width="550px">
+<img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding009.png" width="550px">
 
 - LOO(Leave-One-Out)を使用する際は注意が必要です。
 - ※一個抜き法
-- <img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding010.png" width="550px">
+<img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding010.png" width="550px">
 
-- 例)
-- 0番目の「feature_mean」は0番目を除いた「target(目的変数)」の平均となります。
+例)
+0番目の「feature_mean」は0番目を除いた「target(目的変数)」の平均となります。
 
 - これで、「target(目的変数)」の漏れを回避したようにみえますが、残念ながらこれだけでは真実ではありません。
 
@@ -563,7 +563,7 @@ Target(=1)の合計：2
 - スムージング(平滑化)はそれ自身だけでは機能しませんが、他の正則化方法と組み合わせることができます。
 - 例えば、交差検証と組み合わせたりできます。
 
-- <img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding011.png" width="550px">
+<img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding011.png" width="550px">
 
 - 出現頻度が0にならないようにハイパーパラメータアルファを加算します。
 - アルファが0の場合、正則化は実施されず、無限に近づくと、globalmeanとなります。
@@ -585,10 +585,10 @@ Target(=1)の合計：2
 
 
 - <まとめ>
-- ・「mean encodings」にはたくさんの正規化方法があります。
-- ・「target(目的変数)」の漏れをなくしてくれます。
-- ・交差検証もしくは「Expanding mean」が実用的です。
-- 
+- 「mean encodings」にはたくさんの正規化方法があります。
+- 「target(目的変数)」の漏れをなくしてくれます。
+- 交差検証もしくは「Expanding mean」が実用的です。
+
 ### Extensions and generalizations
 ### Mean encoding implementations notebook
 ### Final project advice #3
