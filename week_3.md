@@ -456,20 +456,23 @@ target(目的変数)を使用して、特徴量を生成します。
 - 「feature(カテゴリ変数)」を数値にエンコードする必要があります。
 - 通常、「Label encoding」を使用します。
 - 都市を「Label encoding」して、数値化します。⇒「feature_label」
- 例)
- Moscow：1
- Tver：2
- Klin：3
+- 例)
+- Moscow：1
+- Tver：2
+- Klin：3
 
 次に「mean encoding」を使用してみます。⇒「feature_mean」
 ここでは、 「feature(カテゴリ変数)」 毎の確率を算出します。
- 例)
- Moscow：5
- Target(=1)の合計：2
- 2/5=0.4
 
-ここでは「feature(カテゴリ変数)」 毎の確率を使用して、「mean encoding」しましたが、
-他にも方法(自然対数や、合計、差分など)があります。
+例)
+
+Moscow：5
+
+Target(=1)の合計：2
+
+2/5=0.4
+
+ここでは「feature(カテゴリ変数)」 毎の確率を使用して、「mean encoding」しましたが、他にも方法(自然対数や、合計、差分など)があります。
 
 <img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding006.png" width="550px">
 
@@ -481,7 +484,7 @@ target(目的変数)を使用して、特徴量を生成します。
 
 
 - 「Label encoding」と「mean encoding」の違いを見てみます。
- <違い①>
+- <違い①>
 - class0とclass1でヒストグラムをプロットしてみます。
 - 「Label encoding」はランダムに並んでおり、 「target(目的変数)」と相関関係はありません。
 - 「mean encoding 」は、 class0とclass1を分類しやすくなる。
@@ -491,7 +494,7 @@ target(目的変数)を使用して、特徴量を生成します。
 <img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding003.png" width="550px">
 
 
- <違い②>
+- <違い②>
 - 機械学習では決定木を用いることが多いが、「Label encoding」より「mean encoding」の方がより、より短い木で損失を少なくできます。
 <img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding004.png" width="550px">
 
