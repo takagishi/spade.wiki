@@ -530,61 +530,61 @@ MAPEの議論の時に、(MAPEを最小化する)最適な定数モデルは[重
 - 過学習の回避のために、正則化を次のセクションで学びます。
 - 
 # Regularization
-- 
+
 - 「mean encoding 」はそのまま、使用できないことが以前のビデオで分かったので、このビデオではRegularization(正則化)について学びます。
-- 
+
 - 正則化は以下の4つの方法があります。
-- 
+
 - １．交差検証
 - ２．スムージング(平滑化)
 - ３．ノイズを加える
 - ４．Expanding mean
-- 
+
 - それぞれ説明していきます。
-- 
-- １．交差検証
-- 
+
+１．交差検証
+
 - データを4～5分割して、学習データと検証用データとして、評価します。
 - 各回で測定した精度の平均をとります。
-- 
+
 - <img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding009.png" width="550px">
-- 
+
 - LOO(Leave-One-Out)を使用する際は注意が必要です。
 - ※一個抜き法
 - <img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding010.png" width="550px">
-- 
+
 - 例)
 - 0番目の「feature_mean」は0番目を除いた「target(目的変数)」の平均となります。
-- 
+
 - これで、「target(目的変数)」の漏れを回避したようにみえますが、残念ながらこれだけでは真実ではありません。
-- 
-- 
-- ２．スムージング(平滑化)
-- 
+
+
+２．スムージング(平滑化)
+
 - スムージング(平滑化)はそれ自身だけでは機能しませんが、他の正則化方法と組み合わせることができます。
 - 例えば、交差検証と組み合わせたりできます。
-- 
+
 - <img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding011.png" width="550px">
-- 
+
 - 出現頻度が0にならないようにハイパーパラメータアルファを加算します。
 - アルファが0の場合、正則化は実施されず、無限に近づくと、globalmeanとなります。
 - アルファは正則化の量を制御します。
-- 
-- 
-- ３．ノイズを加える
-- 
+
+
+３．ノイズを加える
+
 - 学習データにノイズを加えて、「endode」の品質を下げます。
 - この方法はかなり不安定で、動作させるのは難しいです。
 - 主な問題は追加するノイズの量です。
 - ノイズが多すぎるとモデルの品質が悪化し、少なすぎると正則化がうまくいきません。
-- 
-- 
-- ４．Expanding mean
-- 
+
+
+４．Expanding mean
+
 - 「Expanding mean」を使用すると、「target(目的変数)」の漏れを最小限にすることはできます。
 - ハイパーパラメータの調整が不要です。
-- 
-- 
+
+
 - <まとめ>
 - ・「mean encodings」にはたくさんの正規化方法があります。
 - ・「target(目的変数)」の漏れをなくしてくれます。
