@@ -658,6 +658,8 @@ LOO(Leave-One-Out)を使用する際は注意が必要です。
 <img src="https://github.com/takagishi/spade/blob/master/wiki/cousera/3week_mean-encoding013.png" width="550px">
 
 
+時系列の場合はどうでしょうか？
+
 時系列のないデータセットでは、すべてのルールを使用して、統計を計算する必要がありますが、
 時系列の場合は前日、前週などの平均を計算することができます。
 
