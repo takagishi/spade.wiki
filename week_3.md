@@ -637,9 +637,9 @@ LOO(Leave-One-Out)を使用する際は注意が必要です。
 
 - 交差検証もしくは「Expanding mean」が実用的です。
 
-### Extensions and generalizations
+# Extensions and generalizations
 
-ここでは「mean encoding」の一般化と拡張について学びます。
+ここでは「mean encoding」の拡張について学びます。
 
 多対多の関係をもつドメインに対して、どのようにエンコードすれば良いでしょうか？
 
