@@ -32,7 +32,6 @@ How do we tune Hyperparameter
 
 ### Hyperparameter tuning II
 Tree Based Model
-1.
 
 ### How to find sufficient `n_estimators` in Random Forest
 
