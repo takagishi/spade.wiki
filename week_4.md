@@ -32,6 +32,7 @@ How do we tune Hyperparameter
 
 ### Hyperparameter tuning II
 Tree Based Model
+[TreeBased Parameter](https://github.com/takagishi/spade/wiki/HyperParameter)
 
 ### How to find sufficient `n_estimators` in Random Forest
 
