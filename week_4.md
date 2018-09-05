@@ -46,6 +46,8 @@ Tree Based Model
                  - Dropout / DropConnect
                  - Static DropConnect
 
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_NeuralNet001.png)
+
 **Linear Model**
 * Scikit-learn - SVC / SVR
 - LogisticRegression / Linear Regression + regularizer
