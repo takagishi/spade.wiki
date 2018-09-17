@@ -154,10 +154,15 @@ Matrix Factorization: 次元削減と特徴抽出のための非常に一般的�
 カテゴリの特徴を実数値に変換するために適用できる
 
 **What is Matrix Factorization?**
-行：ユーザー
-列：アイテム
+
+* 行：ユーザー
+* 列：アイテム
+行列を分解して、次元削減を行う
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/AdvancedFeatures003.png)
 
+**Documents\words example**
+テキストデータも Matrix Factorization によって次元削減できる。
+feature metric のサイズを削減し、実数値の特徴量を抽出するのに効率の良い方法である。
 ### Feature Interactions
 ### t-SNE
 ### Additional Materials and Links
