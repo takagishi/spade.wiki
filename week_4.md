@@ -160,9 +160,8 @@ Featured engineering: row データから価値のある特徴量を生成して
 行列を分解して、次元削減を行う
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/AdvancedFeatures003.png)
 
-**Documents\words example**
-テキストデータも Matrix Factorization によって次元削減できる。
-feature metric のサイズを削減し、実数値の特徴量を抽出するのに効率の良い方法である。
+**Example of feature fusion**
+
 ### Feature Interactions
 ### t-SNE
 ### Additional Materials and Links
