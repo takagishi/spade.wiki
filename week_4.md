@@ -139,7 +139,7 @@ Tree Based Model
 
 ## Advanced features II
 ### Statistics and distance based features
-Featured engineering: row データから価値のある特徴量を生成して、モデルの精度を向上させる
+Featured engineering: rowデータから価値のある特徴量を生成して、モデルの精度を向上させる
 
 ここでは2種類の方法について説明
 
@@ -150,13 +150,13 @@ Featured engineering: row データから価値のある特徴量を生成して
 **Neighbors**
 ### Matrix factorizations
 * Matrix Factorization は次元削減（dimensionality reduction）や特徴抽出（feature extraction）において一般的な方法
-* categorical features から　real-valued　への変換に適応できる
+* categorical features から　real-valued　への変換に適応可能
 * Many of tricks trick suitable for linear models can be useful for MF
 
 Note
 * 一部の列に対してのみ適用可能
 * Good for ensembles
-* それは損失のある変換です
+* 損失の大きい変換
 
 **What is Matrix Factorization?**
 
@@ -166,6 +166,7 @@ Note
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/AdvancedFeatures003.png)
 
 **Example of feature fusion**
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/AdvancedFeatures004.png)
 
 ### Feature Interactions
 ### t-SNE
