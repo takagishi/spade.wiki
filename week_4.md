@@ -149,9 +149,9 @@ Featured engineering: row データから価値のある特徴量を生成して
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/AdvancedFeatures002.png)
 **Neighbors**
 ### Matrix factorizations
-Matrix Factorization: 次元削減と特徴抽出のための非常に一般的なアプローチ
-
-カテゴリの特徴を実数値に変換するために適用できる
+*Matrix Factorization is a very general approach for dimensionality reduction and feature extraction
+*It can be applied for transforming categorical features into real-valued
+*Many of tricks trick suitable for linear models can be useful for MF.
 
 **What is Matrix Factorization?**
 
