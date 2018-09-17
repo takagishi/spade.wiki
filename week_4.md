@@ -149,6 +149,15 @@ Featured engineering: row データから価値のある特徴量を生成して
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/AdvancedFeatures002.png)
 **Neighbors**
 ### Matrix factorizations
+Matrix Factorization: 次元削減と特徴抽出のための非常に一般的なアプローチ
+
+カテゴリの特徴を実数値に変換するために適用できる
+
+**What is Matrix Factorization?**
+行：ユーザー
+列：アイテム
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/AdvancedFeatures003.png)
+
 ### Feature Interactions
 ### t-SNE
 ### Additional Materials and Links
