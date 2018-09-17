@@ -140,12 +140,14 @@ Tree Based Model
 ## Advanced features II
 ### Statistics and distance based features
 Featured engineering: row データから価値のある特徴量を生成して、モデルの精度を向上させる
+
 ここでは2種類の方法について説明
-Useful features
+
+**Useful features**
 
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/AdvancedFeatures001.png)
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/AdvancedFeatures002.png)
-Neighbors
+**Neighbors**
 ### Matrix factorizations
 ### Feature Interactions
 ### t-SNE
