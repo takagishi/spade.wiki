@@ -142,8 +142,8 @@ Tree Based Model
 Featured engineering: row データから価値のある特徴量を生成して、モデルの精度を向上させる
 ここでは2種類の方法について説明
 Useful features
-![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_Statistics and distance based features001.png)
-![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_Statistics and distance based features002.png)
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/AdvancedFeatures001.png)
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/AdvancedFeatures002.png)
 Neighbors
 ### Matrix factorizations
 ### Feature Interactions
