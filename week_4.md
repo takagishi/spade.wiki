@@ -191,6 +191,8 @@ Springleafで用いた方法の紹介。
 * categorical features から　real-valued　への変換に適応可能
 * Many of tricks trick suitable for linear models can be useful for MF
 
+[（参考）Matrix factorizationsとは](https://qiita.com/ysekky/items/c81ff24da0390a74fc6c)
+
 Note
 * 一部の列に対してのみ適用可能
 * Good for ensembles
@@ -208,7 +210,7 @@ Note
 
 **Implementation**
 
-sklearnでさまざまなMF手法を利用できる
+sklearnでさまざまなMF手法を利用できる。
 
 * SVD and PCA
   * Matrix Factorizationにおいてスタンダードな手法
