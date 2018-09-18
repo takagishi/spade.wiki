@@ -149,21 +149,39 @@ Ad_positionにラベルを付けて分類することができるが、featured 
 
 ポイントは、「最もAd_priceが安い広告が注目されるのではないか」と予測すること。
 
-![](https://github.com/takagishi/spade/blob/master/wiki/cousera/AdvancedFeatures001.png)
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_AdvancedFeatures001.png)
 
 広告ごとにすべてのユーザーとページに最低価格と最高価格を追加。
 
 最低価格の広告の位置も使用することで、次のような特徴量を追加できる。
 
-![](https://github.com/takagishi/spade/blob/master/wiki/cousera/AdvancedFeatures002.png)
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_AdvancedFeatures002.png)
+
+**Neighbors**
+
+CTRのように、有益な特徴量を集め、グループ化することは難しい。
+そこで、次の例では近傍分析を行う。
+
+[（参考）k近傍法](https://dev.classmethod.jp/machine-learning/2017ad_20171218_knn/)
+
+（例）ある物件のレンタル価格を予測する場合
+* 500m、1000m、1500m圏内の住宅の数、平均価格、広さ
+* 近隣の学校、スーパーマーケット、駐車場の数
+* 地下鉄の駅やジムのような、最も関心のある対象物までの距離も有用であり得る
 
 **KNN features in Springleaf**
 
-前の例のように、有益な特徴量を集め、グループ化することは難しい。
+* Mean encode all the variables
+* For every point, find 2000 nearest neighbors using Bray-Curtis metric
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_AdvancedFeatures005.png)
 
-そこで、近傍分析を行った柔軟な方法について紹介する。
+* Calculate various features from those 2000 neighbors
+* Mean target of nearest 5,10,15,500, 2000 neighbors
+* Mean distance to 10 closest neighbors
+*  Mean distance to 10 closest neighbors with target 1
+*  Mean distance to 10 closest neighbors with target 0
 
-[（参考）k近傍法](https://dev.classmethod.jp/machine-learning/2017ad_20171218_knn/)
+
 
 ### Matrix factorizations
 * Matrix Factorization は次元削減（dimensionality reduction）や特徴抽出（feature extraction）において一般的な方法
@@ -180,10 +198,10 @@ Note
 * 行：ユーザー
 * 列：アイテム
 行列を分解して、次元削減を行う
-![](https://github.com/takagishi/spade/blob/master/wiki/cousera/AdvancedFeatures003.png)
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_AdvancedFeatures003.png)
 
 **Example of feature fusion**
-![](https://github.com/takagishi/spade/blob/master/wiki/cousera/AdvancedFeatures004.png)
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_AdvancedFeatures004.png)
 
 ### Feature Interactions
 ### t-SNE
