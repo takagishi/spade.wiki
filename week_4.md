@@ -142,6 +142,7 @@ Tree Based Model
 Featured engineeringとは、rowデータから価値のある特徴量を生成して、モデルの精度を向上させる手法を指す。
 
 **Useful features**
+
 CTR(Click Through Rate) データセットを例にしてみる。
 
 Ad_positionにラベルを付けて分類することができるが、featured engineeringを適用する。
@@ -150,7 +151,9 @@ Ad_positionにラベルを付けて分類することができるが、featured 
 
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/AdvancedFeatures001.png)
 
-広告ごとにすべてのユーザーとページに最低価格と最高価格を追加。最低価格の広告の位置も使用する。
+広告ごとにすべてのユーザーとページに最低価格と最高価格を追加。
+
+最低価格の広告の位置も使用することで、次のような特徴量を追加できる。
 
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/AdvancedFeatures002.png)
 **Neighbors**
