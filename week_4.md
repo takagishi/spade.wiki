@@ -263,7 +263,21 @@ f1とf2をかけることもFeature Interactionsと言える。
 
 （すごく難しい内容）
 
-[（参考）sklearn-Manifold learning](http://scikit-learn.org/stable/modules/manifold.html)
+Manifold learning（多様体学習）は、非線形データの次元削減アプローチ。
+ビデオでは、各データ間の距離がほぼ保たれるように、高次元空間から小次元空間にデータを射影する方法と言っていた。
+
+[（参考）sklearn--Manifold learning](http://scikit-learn.org/stable/modules/manifold.html)
+
+**Example: tSNE on MNIST**
+
+MNIST(手書き数字データセット)を可視化した際の分布を示す。
+
+* 左図：tSNEによる可視化
+* 中央図：MNISTのデータ分布
+* 右図：ランダムデータ
+
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_AdvancedFeatures010.png)
+
 ### Additional Materials and Links
 
 
