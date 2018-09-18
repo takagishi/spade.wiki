@@ -171,6 +171,7 @@ CTRのように、有益な特徴量を集め、グループ化することは�
 
 **KNN features in Springleaf**
 
+Springleafで用いた方法の紹介。
 * Mean encode all the variables
 * For every point, find 2000 nearest neighbors using Bray-Curtis metric
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_AdvancedFeatures005.png)
