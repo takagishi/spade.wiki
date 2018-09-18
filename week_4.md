@@ -295,7 +295,7 @@ tSNEはいつでも役立つ魔法のようなものではなく、パラメー�
 * 確率的性質を持つため、同一データ、同一パラメータでも結果は異なる場合がある
   * 訓練データとテストデータを一緒に射影する必要あり
 * 特徴量が多いと実行時間がかかる
-  * 射影前に次元削減するのが一般的（500→１00に減らすなど）
+  * 射影前に次元削減するのが一般的（500→100に減らすなど）
 * tSNEはsklearnライブラリにある
 * But personally I prefer you use stand-alone implementation python package tsne due to its’ faster speed.
 
