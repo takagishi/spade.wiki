@@ -239,6 +239,12 @@ sklearnでさまざまなMF手法を利用できる。
 
 It was nothing that both methods results in practically the same new feature representations... 
 
+**Example of interactions（実数値）**
+
+f1とf2をかけることもFeature Interactionsと言える。
+その他符号（+,-,×,÷）も同様に扱う。
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_AdvancedFeatures008.png)
+
 ### t-SNE
 ### Additional Materials and Links
 
