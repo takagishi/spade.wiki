@@ -249,7 +249,21 @@ f1とf2をかけることもFeature Interactionsと言える。
 単一のツリーではなく、それらのアンサンブルを使用する場合（ランダムフォレストなど）に適用可能。
 高次の相互作用を抽出するための強力な方法である。
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_AdvancedFeatures009.png)
+
 ### t-SNE
+
+非線形モデルの次元削減方法について取り扱う。
+
+* tSNEは視覚化のための優れたツール
+* 出力結果を特徴量として使用できる
+* 結果の解釈に要注意
+* Try different perplexities（異なる錯覚を試してね）
+
+**Manifold learning methods**
+
+（すごく難しい内容）
+
+[（参考）sklearn-Manifold learning](http://scikit-learn.org/stable/modules/manifold.html)
 ### Additional Materials and Links
 
 
