@@ -278,6 +278,28 @@ MNIST(手書き数字データセット)を可視化した際の分布を示す�
 
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_AdvancedFeatures010.png)
 
+tSNEによる隣接クラスタは、視覚的に類似した数字に対応している。
+「5」のクラスタは「3」と隣接していて、「6」と「8」の位置を調整している。
+
+tSNEはいつでも役立つ魔法のようなものではなく、パラメータの選択に依存する。
+
+**Interactive Example**
+
+下記リンクでは、tSNEの結果を理解し解釈する方法に関する記事が掲載されている。
+[How to Use t-SNE Effectively](https://distill.pub/2016/misread-tsne/)
+
+**Practical Notes**
+
+* 結果はハイパーパラメータ（perplexity）に大きく依存する
+  * Good practice is to use several projections with　different perplexities (5-100)
+* 確率的性質を持つため、同一データ、同一パラメータでも結果は異なる場合がある
+  * 訓練データとテストデータを一緒に射影する必要あり
+* 特徴量が多いと実行時間がかかる
+  * 射影前に次元削減するのが一般的（500→１00に減らすなど）
+* tSNEはsklearnライブラリにある
+* But personally I prefer you use stand-alone implementation python package tsne due to its’ faster speed.
+
+
 ### Additional Materials and Links
 
 
