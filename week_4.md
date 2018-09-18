@@ -139,13 +139,14 @@ Tree Based Model
 
 ## Advanced features II
 ### Statistics and distance based features
-Featured engineering: rowデータから価値のある特徴量を生成して、モデルの精度を向上させる
-
-ここでは2種類の方法について説明
+Featured engineering　とは、rowデータから価値のある特徴量を生成して、モデルの精度を向上させる手法を指す。
 
 **Useful features**
-
+CTR(Click Through Rate) データセットを例にしてみる。
+Ad_positionにラベルを付けて分類することができるが、featured engineeringを適用する。
+ポイントは、「最もAd_priceが安い広告が注目されるのではないか」と予測すること。
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/AdvancedFeatures001.png)
+広告ごとにすべてのユーザーとページに最低価格と最高価格を追加。最低価格の広告の位置も使用する。
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/AdvancedFeatures002.png)
 **Neighbors**
 ### Matrix factorizations
