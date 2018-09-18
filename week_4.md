@@ -204,6 +204,16 @@ Note
 **Example of feature fusion**
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_AdvancedFeatures004.png)
 
+**Implementation**
+
+sklearnでさまざまなMF手法を利用できる
+* SVD and PCA
+− Standart tools for Matrix Factorization
+• TruncatedSVD
+− Works with sparse matrices
+• Non-negative Matrix Factorization (NMF)
+− Ensures that all latent factors are non-negative
+− Good for counts-like data
 ### Feature Interactions
 ### t-SNE
 ### Additional Materials and Links
