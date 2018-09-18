@@ -196,9 +196,9 @@ Note
 
 **What is Matrix Factorization?**
 
+次のようなユーザーアイテム行列（図一番右）を分解することによって、次元削減することができる。
 * 行：ユーザー
 * 列：アイテム
-行列を分解して、次元削減を行う
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_AdvancedFeatures003.png)
 
 **Example of feature fusion**
