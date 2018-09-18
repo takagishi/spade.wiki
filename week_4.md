@@ -208,7 +208,7 @@ Note
 
 sklearnでさまざまなMF手法を利用できる
 
-* SVD and PCA
+* SVD and PCA//
 − Matrix Factorizationにおいてスタンダードな手法
 * TruncatedSVD
 − sparse matricesで使用
