@@ -244,6 +244,11 @@ f1とf2をかけることもFeature Interactionsと言える。
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_AdvancedFeatures008.png)
 
 **Extract features from DT**
+
+決定木の各葉をバイナリ変数に置き換える。
+単一のツリーではなく、それらのアンサンブルを使用する場合（ランダムフォレストなど）に適用可能。
+高次の相互作用を抽出するための強力な方法である。
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_AdvancedFeatures009.png)
 ### t-SNE
 ### Additional Materials and Links
 
