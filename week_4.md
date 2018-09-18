@@ -149,7 +149,7 @@ CTR(Click Through Rate) データセットを例にしてみる。
 
 Ad_positionにラベルを付けて分類することができるが、featured engineeringを適用する。
 
-ポイントは、「最もAd_priceが安い広告が注目されるのではないか」と予測すること。
+ポイントは、「最もAd_priceが安い広告が注目されるのではないか」と推測すること。
 
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_AdvancedFeatures001.png)
 
@@ -180,9 +180,9 @@ Springleafで用いた方法の紹介。
 
 * Calculate various features from those 2000 neighbors
 * Mean target of nearest 5,10,15,500, 2000 neighbors
-* Mean distance to 10 closest neighbors
-*  Mean distance to 10 closest neighbors with target 1
-*  Mean distance to 10 closest neighbors with target 0
+  * Mean distance to 10 closest neighbors
+  *  Mean distance to 10 closest neighbors with target 1
+  *  Mean distance to 10 closest neighbors with target 0
 
 
 
@@ -221,6 +221,22 @@ sklearnでさまざまなMF手法を利用できる。
   * counts-like dataに適している
 
 ### Feature Interactions
+
+特徴量の相互作用について、以下の３つを学習する。
+
+*  We looked at ways to build an interaction of categorical attributes
+*  Extended this approach to real-valued features
+*  Learn how to extract features via decision trees
+
+**Example of interactions（カテゴリカル変数）**
+
+2種類の方法が挙げられる。
+1. f1とf2のテキスト値をOneHotで連結し、その結果を新しいカテゴリカル特徴量f_joinとして使用すること
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_AdvancedFeatures005.png)
+2. まず、f1とf2それぞれOneHotを適用する。 次に、f1でエンコードされたメトリックの各列にf2でエンコードされたメトリックの各列を掛けて、新しいメトリックを作成する。
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_AdvancedFeatures006.png)
+It was nothing that both methods results in practically the same new feature representations... 
+
 ### t-SNE
 ### Additional Materials and Links
 
