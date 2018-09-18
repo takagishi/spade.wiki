@@ -1,3 +1,5 @@
+
+***
 # Hyperparameter Optimization(shimano)
 ## 学習目標
 - 主要なモデルについて最も重要なハイパーパラメータをリストアップする。それらの影響を説明する
@@ -208,14 +210,17 @@ Note
 
 sklearnでさまざまなMF手法を利用できる
 
-* SVD and PCA//
+* SVD and PCA
+
 − Matrix Factorizationにおいてスタンダードな手法
 * TruncatedSVD
+
 − sparse matricesで使用
 * Non-negative Matrix Factorization (NMF)
 − すべての潜在因子が非負であることを保証する
 
 − counts-like dataに適している
+
 ### Feature Interactions
 ### t-SNE
 ### Additional Materials and Links
