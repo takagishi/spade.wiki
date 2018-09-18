@@ -156,7 +156,15 @@ Ad_positionにラベルを付けて分類することができるが、featured 
 最低価格の広告の位置も使用することで、次のような特徴量を追加できる。
 
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/AdvancedFeatures002.png)
-**Neighbors**
+
+**KNN features in Springleaf**
+
+前の例のように、有益な特徴量を集め、グループ化することは難しい。
+
+そこで、近傍分析を行った柔軟な方法について紹介する。
+
+[（参考）k近傍法](https://dev.classmethod.jp/machine-learning/2017ad_20171218_knn/)
+
 ### Matrix factorizations
 * Matrix Factorization は次元削減（dimensionality reduction）や特徴抽出（feature extraction）において一般的な方法
 * categorical features から　real-valued　への変換に適応可能
