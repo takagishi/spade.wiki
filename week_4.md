@@ -234,7 +234,9 @@ sklearnでさまざまなMF手法を利用できる。
 1. f1とf2のテキスト値をOneHotで連結し、その結果を新しいカテゴリカル特徴量f_joinとして使用すること
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_AdvancedFeatures006.png)
 2. まず、f1とf2それぞれOneHotを適用する。 次に、f1でエンコードされたメトリックの各列にf2でエンコードされたメトリックの各列を掛けて、新しいメトリックを作成する。
-![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_AdvancedFeatures007.png)
+
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_AdvancedFeatures007.png)
+
 It was nothing that both methods results in practically the same new feature representations... 
 
 ### t-SNE
