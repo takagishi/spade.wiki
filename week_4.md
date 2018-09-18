@@ -207,13 +207,14 @@ Note
 **Implementation**
 
 sklearnでさまざまなMF手法を利用できる
+
 * SVD and PCA
-− Standart tools for Matrix Factorization
+− Matrix Factorizationにおいてスタンダードな手法
 • TruncatedSVD
-− Works with sparse matrices
+− sparse matricesで使用
 • Non-negative Matrix Factorization (NMF)
-− Ensures that all latent factors are non-negative
-− Good for counts-like data
+− すべての潜在因子が非負であることを保証する
+− counts-like dataに適している
 ### Feature Interactions
 ### t-SNE
 ### Additional Materials and Links
