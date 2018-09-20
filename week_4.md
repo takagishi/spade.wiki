@@ -257,7 +257,7 @@ f1とf2をかけることもFeature Interactionsと言える。
 * tSNEは視覚化のための優れたツール
 * 出力結果を特徴量として使用できる
 * 結果の解釈に要注意
-* Try different perplexities（異なる錯覚を試してね）
+* Try different perplexities（異なるパラメータ値を試してね）
 
 **Manifold learning methods**
 
