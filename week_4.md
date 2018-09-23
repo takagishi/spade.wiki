@@ -206,6 +206,12 @@ Note
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_AdvancedFeatures003.png)
 
 **Example of feature fusion**
+
+* vanilla BOW: bag of words　のこと
+* BOW(bigrams): ２単語以上を１つのまとまりとして扱う手法（Bag of Bigrams とも呼ばれる）
+
+行列最適化手法でそれぞれの特徴量を連結
+
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_AdvancedFeatures004.png)
 
 **Implementation**
@@ -244,11 +250,6 @@ f1とf2をかけることもFeature Interactionsと言える。
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_AdvancedFeatures008.png)
 
 **Extract features from DT**
-
-* vanilla BOW: bag of words　のこと
-* BOW(bigrams): ２単語以上を１つのまとまりとして扱う手法（Bag of Bigrams とも呼ばれる）
-
-行列最適化手法でそれぞれの特徴量を連結
 
 決定木の各葉をバイナリ変数に置き換える。
 単一のツリーではなく、それらのアンサンブルを使用する場合（ランダムフォレストなど）に適用可能。
