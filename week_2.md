@@ -1,3 +1,27 @@
+# TOC
+  - [学習目標](#学習目標)
+  - [Exploratory data analysis](#exploratory-data-analysis)
+    - [Exploratory data analysis(探索的データ分析)](#exploratory-data-analysis探索的データ分析)
+    - [Building intuition about the data(データについての直観の構築)](#building-intuition-about-the-dataデータについての直観の構築)
+    - [Exploring anonymized data(匿名化されたデータの調査)](#exploring-anonymized-data匿名化されたデータの調査)
+    - [Visualizations(視覚化)](#visualizations視覚化)
+    - [Dataset cleaning and other things to check(データセットのクリーニンやその他チェック)](#dataset-cleaning-and-other-things-to-checkデータセットのクリーニンやその他チェック)
+    - [追加コンテンツ](#追加コンテンツ)
+    - [EDA example](#eda-example)
+  - [Validation(検証)](#validation検証)
+    - [Validation and overfitting(検証と過学習)](#validation-and-overfitting検証と過学習)
+    - [Validation strategies(検証戦略)](#validation-strategies検証戦略)
+    - [Data splitting strategies(データ分割戦略)](#data-splitting-strategiesデータ分割戦略)
+    - [Problems occurring during validation(検証時の問題)](#problems-occurring-during-validation検証時の問題)
+    - [追加コンテンツ](#追加コンテンツ-1)
+  - [Data leakages（データリーク）](#data-leakagesデータリーク)
+    - [Basic data leaks（基本的なデータリーク）](#basic-data-leaks基本的なデータリーク)
+    - [Leaderboard probing and examples of rare data leaks（リーダーボードの探索と稀有なデータリークの例）](#leaderboard-probing-and-examples-of-rare-data-leaksリーダーボードの探索と稀有なデータリークの例)
+    - [Expedia challenge（Expediaチャレンジ）](#expedia-challengeexpediaチャレンジ)
+    - [Data leakages（データリーク）](#data-leakagesデータリーク-1)
+    - [追加コンテンツ](#追加コンテンツ-2)
+    - [Final project advice](#final-project-advice)
+***
 ## 学習目標
 - 主要な視覚化ツールを説明する
 - データに関する仮説を生成する
