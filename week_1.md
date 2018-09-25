@@ -1,4 +1,4 @@
-#TOC
+# TOC
 - [Welcome to "How to win a data science competition"](#welcome-to-how-to-win-a-data-science-competition)
 - [Competition mechanics](#competition-mechanics)
 - [Recap of main ML algorithms](#recap-of-main-ml-algorithms)
