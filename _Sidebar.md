@@ -5,7 +5,7 @@
 　┗[[gitについて]]  
 * [[Kaggle]]  
   ┣[[week_1]]  
-  ┃　┗[[プログラミング課題_WEEK1]]  
+  ┃　┗[[program_WEEK1]]  
   ┣[[week_2]]  
   ┣[[week_3]]  
   ┗[[week_4]]  
