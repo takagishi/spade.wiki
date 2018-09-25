@@ -1,3 +1,24 @@
+#TOC
+- [Metrics optimization](#metrics-optimization)
+  - [学習目標](#学習目標)
+  - [Motivation](#motivation)
+  - [Regression metrics review I](#regression-metrics-review-i)
+  - [Constants for MSE and MAE](#constants-for-mse-and-mae)
+  - [Regression metrics review II](#regression-metrics-review-ii)
+  - [A note about weighted median](#a-note-about-weighted-median)
+  - [Classification metrics review](#classification-metrics-review)
+  - [General approaches for metrics optimization](#general-approaches-for-metrics-optimization)
+  - [Regression metrics optimization](#regression-metrics-optimization)
+  - [Classification metrics optimization I](#classification-metrics-optimization-i)
+  - [Classification metrics optimization II](#classification-metrics-optimization-ii)
+  - ["Soft kappa" loss implementation](#soft-kappa-loss-implementation)
+  - [Additional material and links](#additional-material-and-links)
+- [Advanced Feature Engineering I](#advanced-feature-engineering-i)
+  - [学習目標](#学習目標-1)
+  - [Mean encodings](#mean-encodings)
+- [Regularization](#regularization)
+- [Extensions and generalizations](#extensions-and-generalizations)
+***
 # Metrics optimization
 ## 学習目標
 - competitionにおける正しい指標の最適化方法の役割を説明する
