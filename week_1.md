@@ -1,3 +1,22 @@
+#TOC
+- [Welcome to "How to win a data science competition"](#welcome-to-how-to-win-a-data-science-competition)
+- [Competition mechanics](#competition-mechanics)
+- [Recap of main ML algorithms](#recap-of-main-ml-algorithms)
+- [Software/Hardware requirements](#softwarehardware-requirements)
+- [Feature preprocessing and generation with respect to models](#feature-preprocessing-and-generation-with-respect-to-models)
+  - [Overview](#overview)
+  - [数値](#数値)
+  - [序数](#序数)
+  - [カテゴリ](#カテゴリ)
+- [日時、座標特徴量](#日時座標特徴量)
+  - [日時](#日時)
+  - [座標](#座標)
+- [欠損値の扱い](#欠損値の扱い)
+- [Feature extraction from text and images](#feature-extraction-from-text-and-images)
+  - [Bag of words](#bag-of-words)
+  - [word2vec, CN](#word2vec-cn)
+- [Final project](#final-project)
+***
 # Welcome to "How to win a data science competition"
 ```
 ・競技ルールを読みましょう  
