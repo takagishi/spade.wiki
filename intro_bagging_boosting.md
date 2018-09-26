@@ -14,7 +14,7 @@
 + stacknet
 
 ### 平均値
-
+![単純平均化](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_ensemble_intro1.png)
 
 ## Bagging
 ## Boosting 
