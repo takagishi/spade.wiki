@@ -6,14 +6,29 @@
 よりより予測を得る手法のこと  
 様々な手法がある
 + 平均値  
+```diff
   年齢を予測するモデルを考えてみよう
   同じ制度(R2乗値を持った)2つのモデル存在している　　
-  
-![単純平均化](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_ensemble_intro1.png)
+  左のモデルは50歳以下で誤差が小さく(予測◎)、50歳越えは誤差が大きい(予測×)
+  右のモデルは50歳以下で誤差が大きく(予測×)、50歳越えは誤差が小さい(予測◎)
++  単純にいいとこ取りをするならば平均化 
+```  
+![単純平均化1](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_ensemble_intro1.png)
+![単純平均化2](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_ensemble_intro2.png)
+
 + 加重平均
-![加重平均](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_ensemble_intro2.png)
+```diff
+  でももっと良くなるのかもしれないので試してみる加重平均を取ってみる
+　下記例ではモデル１を70％・モデル2を30％の重みづけ
+```
+![加重平均](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_ensemble_intro3.png)
 + 条件付き平均値 
-![条件付き平均値](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_ensemble_intro3.png)
+```diff
+  単体のモデルを見るとより上手くFITしているように見える(特定の50歳以下や50歳越え)　
+  だから50歳以下の場合はモデル１を50歳越えの場合はモデル2を採用する
++　※どの部分によりFITしているかを知っている必要があるけど・・・
+```
+![条件付き平均値](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_ensemble_intro4.png)
 下記のこれらは次回以降  
 + bagging
 + boosting
