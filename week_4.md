@@ -351,9 +351,9 @@ tSNEはいつでも役立つ魔法のようなものではなく、パラメー�
 - 実践的な課題でアンサンブルを上手く(Successfullyに)実装する
 
 ## Ensembling
-### Introduction into ensemble methods
-### Bagging
-### Boosting
+### [[Introduction into ensemble methods|intro_bagging_boosting]]
+### [[Bagging|intro_bagging_boosting]]
+### [[Boosting|intro_bagging_boosting]]
 ### Stacking
 ### StackNet
 ### Ensembling Tips and Tricks
