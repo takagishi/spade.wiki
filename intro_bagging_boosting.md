@@ -1,4 +1,4 @@
-#TOC
+# TOC
 
 ***
 ## Introduction into ensemble methods
@@ -39,17 +39,28 @@
 ## Bagging
 ```diff
 + BAGGINGとは、正解率を上げるために同じモデルの異なるバージョンの平均を取ることである
+成功事例でいうとRandomForestが上げられる
+
+何故Baggingが必要かというと機械学習のエラーは2つの要因がある
+- 1. Biasによるエラー(High bias (+Low variance) →未学習(under fitting))
+- 2. Varianceによるエラー(High Variance (+ Low bias)→過学習(over fitting)）
 ```
+
 成功事例でいうとRandomForestが上げられる
 何故Baggingが必要かというと機械学習のエラーは2つの要因がある
 1. Biasによるエラー(High bias (+Low variance) →未学習(under fitting))
 1. Varianceによるエラー(High Variance (+ Low bias)→過学習(over fitting)）
-
 ![bias_variance1](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_ensemble_bagging1.jpg)
 ![bias_variance2](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_ensemble_bagging2.PNG)
 ![underfitting](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_ensemble_bagging3.PNG)
-![overfitting](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_ensemble_bagging4.PNG)
+実際は車を購入した若い人を事例に上げている  
+一般的には若い人は高級車を購入しないという事でモデルは購入しないと予測した  
+あまりに一般的で予測出来ていないという事が発生  
 
+![overfitting](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_ensemble_bagging4.PNG)
+茶色い目をして緑の家にするんでいる、名前がJohnという人物が高級車を購入していた  
+たとえこのようなデータを使用してモデルが「このような人物が高級車を購入する」と予測しても意味がない  
+同じデータが発生するのか？！
 
 ### baggingをコントロールするパラメータ
 + seedを変更する
