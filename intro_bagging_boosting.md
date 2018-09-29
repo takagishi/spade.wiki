@@ -30,11 +30,44 @@
 ```
 ![条件付き平均値](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_ensemble_intro4.png)
 下記のこれらは次回以降  
+
 + bagging
 + boosting
 + stacking
 + stacknet
 
 ## Bagging
+```diff
++ BAGGINGとは、正解率を上げるために同じモデルの異なるバージョンの平均を取ることである
+```
+成功事例でいうとRandomForestが上げられる
+何故Baggingが必要かというと機械学習のエラーは2つの要因がある
+1. Biasによるエラー(High bias (+Low variance) →未学習(under fitting))
+1. Varianceによるエラー(High Variance (+ Low bias)→過学習(over fitting)）
+
+![bias_variance1](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_ensemble_bagging1.jpg)
+![bias_variance2](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_ensemble_bagging2.PNG)
+![underfitting](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_ensemble_bagging3.PNG)
+![overfitting](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_ensemble_bagging4.PNG)
+
+
+### baggingをコントロールするパラメータ
++ seedを変更する
++ 行サンプリング　or bootstrapping  
+※ここでいうbootstrapとはトレーニングデータからランダムデータセットを作成する方法
++ シャッフル  
+順序を変えることで異なるモデルであるとみなす
++ 列サンプリング
++ モデル固有パラメータ
++ モデルの数自体(通常10個以上)
++ (オプション)並列性
+
+### baggingの事例
++ BaggingClassifier
++ BaggingRegressor
+sckikit-learnの事例を見る
+![scikit-learn_bagging](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_ensemble_bagging5.PNG)
+
+
 
 ## Boosting 
