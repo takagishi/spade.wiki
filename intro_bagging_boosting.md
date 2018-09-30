@@ -1,4 +1,8 @@
 # TOC
+  - [Introduction into ensemble methods](#introduction-into-ensemble-methods)
+  - [Bagging](#bagging)
+    - [baggingをコントロールするパラメータ](#baggingをコントロールするパラメータ)
+    - [baggingの事例](#baggingの事例)
 
 ***
 ## Introduction into ensemble methods
