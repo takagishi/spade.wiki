@@ -94,9 +94,68 @@ sckikit-learnの事例を見る
 + 重みづけベース  
 ![weight_base_example](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_ensemble_boosting2.PNG)
 ある特徴(x0～x3)をもってyを予測するモデルを考える  
-予測結果はpredであるが実際の答えyとの誤差(abs.error)が発生する
-rownum5 は非常に誤差が大きく(予測があまり良くない)、rownum6は誤差が小さい(モデルが良く予測出来ている)
-ここで右端の重みを考える。(実際には重みは色々な算出方法があるが)ここでは、１＋abs.errorを重みとした
+予測結果はpredであるが実際の答えyとの誤差(abs.error)が発生する  
+rownum5 は非常に誤差が大きく(予測があまり良くない)、rownum6は誤差が小さい(モデルが良く予測出来ている)  
+ここで右端の重みを考える。(実際には重みは色々な算出方法があるが)ここでは、１＋abs.errorを重みとした  
+![weight_base_example](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_ensemble_boosting3.PNG)
+ここから何をするかというと、Weightを加えて同じ特徴(x0～x3)をもってyを予測するモデルを考える事が出来る   
+その際、Weightが大きいほど誤差に寄与していることを注意することが出来る  
 
+++ 重みづけベースBoostingパラメータ  
++++ 学習率
+![weight_learning_rate](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_ensemble_boosting4.PNG)
+特定のモデルを100％信頼することはないけれど、加重平均の一形態として少しずつ信用する  
++++ estimators(予測器の数)
+一般的には学習率と反対の関係がある  
+通常決まった数から始めて検証を行う  
+例えばestimator:100で最適な学習率を見つける、ここで0.1と仮定する
+そしてestimator:200(2倍)にして学習率0.05(1/2)を使用する  
+続いて(関係は直線的ではないかもしれないが)計測をする 
++++ インプットモデル  
+様々なモデルを受け入れることが出来るがWeightを受け入れられる必要がある  
++++ その他のboosting type  
+![other_boosting_type](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_ensemble_boosting5.PNG)
 
 + 残差ベース
+画像・動画分類以外のコンペティションで
+アルゴリズムが重要とされるものでよい成績を残している  
+![residual_base_example1](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_ensemble_boosting6.PNG)
+今回はエラーの絶対値ではなく、エラーの方向まで考える  
+![residual_base_example2](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_ensemble_boosting7.PNG)
+1回目で出たエラーをYとして新たに予測を考える  
+そしてnew_predとold_predを合算して予測値とする  
+するとエラーが小さくなる  
+
+++ 残差ベースBoostingパラメータ  
++++ 学習率
+先ほどと同じですが一つのモデルに頼らないという意味＋
+2番目以降のモデルをどれだけ寄与させるかを調整するパラメータです  
++++ estimators(予測器の数)  
+学習率との関係は「重みづけベース」と同じ
++++ Row(sub)sampling  
++++ Column(sub)sampling  
+このboostingタイプでは非常に効くことが知られている
++++ インプットモデル  
+希望するものを使用可能(決定木が良いらしいが)  
++++ その他のboosting type  
+++++ Fully gradient based
+++++ Dart
+Dropoutを持ち決定木自体をランダムに排除する
+効果としては正則化として機能する  
+※Dropout＝DeepLearningである学習の際にニューラルの結合を切断し  
+　様々な予測器をあるように見せる手法  
+
+++ 残差ベース人気の実装
++++ Xgboost
++++ Lightgbm  
+2つとも多くの損失関数をサポートしている  
++++ H2O's GBM
+カテゴリ変数を処理可能な点が面白い  
+モデリングプロセスを細かく制御可能なパラメータ  
++++ Catboost
+強力なパラメータの初期セットを持つのが特徴  
+チューニング時間を短縮することが可能となる  
++++ Sklearn's GBM  
+Scikit-learnの任意のモデルをベースとして置くことが可能
+
+
