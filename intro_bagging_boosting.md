@@ -83,6 +83,20 @@
 sckikit-learnの事例を見る
 ![scikit-learn_bagging](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_ensemble_bagging5.PNG)
 
-
-
 ## Boosting 
+```diff
++ Boostingとは、各モデルが構築した結果の加重平均の一形態であり
++ 前のモデルのパフォーマンスを順次考慮する方法である、
+```
+![boosting](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_ensemble_boosting2.PNG)
+
+### 主要なBoostingのタイプ
++ 重みづけベース  
+![weight_base_example](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_ensemble_boosting2.PNG)
+ある特徴(x0～x3)をもってyを予測するモデルを考える  
+予測結果はpredであるが実際の答えyとの誤差(abs.error)が発生する
+rownum5 は非常に誤差が大きく(予測があまり良くない)、rownum6は誤差が小さい(モデルが良く予測出来ている)
+ここで右端の重みを考える。(実際には重みは色々な算出方法があるが)ここでは、１＋abs.errorを重みとした
+
+
++ 残差ベース
