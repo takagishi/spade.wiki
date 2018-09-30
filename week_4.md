@@ -337,16 +337,7 @@ tSNEはいつでも役立つ魔法のようなものではなく、パラメー�
 ](http://scikit-learn.org/stable/auto_examples/ensemble/plot_feature_transformation.html)
 
 ## Advanced features II programming assignment
-### KNN features implementation
-{
- "cells": [
-  {
-   "cell_type": "markdown",
-   "metadata": {},
-   "source": [
-    "Version 1.1.0"
-   ]
-  },
+### [KNN features implementation](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_KNNfeatures/compute_KNN_features.ipynb)
 
 ***
 
