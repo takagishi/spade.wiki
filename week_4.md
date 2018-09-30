@@ -338,7 +338,15 @@ tSNEはいつでも役立つ魔法のようなものではなく、パラメー�
 
 ## Advanced features II programming assignment
 ### KNN features implementation
-
+{
+ "cells": [
+  {
+   "cell_type": "markdown",
+   "metadata": {},
+   "source": [
+    "Version 1.1.0"
+   ]
+  },
 
 ***
 
