@@ -13,13 +13,13 @@
 http://segafreder.hatenablog.com/entry/2016/05/24/235822  
   
 + things to be mindful of（気をつけること）  
- +  With time sensitive data - respect time（時間に敏感なデータの場合 - 時間を大事に。。）  
- +  Diversity as important as performance（パフォーマンスと同じくらい重要な多様性）  
- +  Diversity may come from :（多様性は。。）  
+  +  With time sensitive data - respect time（時間に敏感なデータの場合 - 時間を大事に。。）  
+  +  Diversity as important as performance（パフォーマンスと同じくらい重要な多様性）  
+  +  Diversity may come from :（多様性は。。）  
    Different algorithms（異なるアルゴリズム）  
    Different input features（異なる入力機能）  
- +  Performance plateauing after N models（N個のモデルの後のパフォーマンスの不安定化）  
- +  Meta model is normally modest（メタモデルは通常適度である）  
+  +  Performance plateauing after N models（N個のモデルの後のパフォーマンスの不安定化）  
+  +  Meta model is normally modest（メタモデルは通常適度である）  
 
 ## StackNet（多層メタモデルネットワークの加重ランク平均）
 a  
