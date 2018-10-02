@@ -1,9 +1,9 @@
 # TOC
-- [Stacking](#Stacking)
-- [StackNet](#StackNet)
+- [Stacking（積み重ね）](#Stacking)
+- [StackNet（多層メタモデルネットワークの加重ランク平均）](#StackNet)
 ***
 ## Stacking（積み重ね）
 
 
 
-## StackNet
+## StackNet（多層メタモデルネットワークの加重ランク平均）
