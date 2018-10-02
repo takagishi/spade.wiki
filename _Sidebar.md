@@ -9,5 +9,5 @@
   ┣[[week_2]]  
   ┣[[week_3]]  
   ┗[[week_4]]  
-　　┗[[HyperParameter]]  
-　　┗[[intro_bagging_boosting]]
+　┗[[HyperParameter]]  
+　┗[[intro_bagging_boosting]]
