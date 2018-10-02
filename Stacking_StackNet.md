@@ -2,7 +2,7 @@
 - [Stacking](#Stacking)
 - [StackNet](#StackNet)
 ***
-## Stacking
+## Stacking（積み重ね）
 
 
 
