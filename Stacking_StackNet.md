@@ -1,6 +1,6 @@
 # TOC
-- [Stacking（積み重ね）](#Stacking)
-- [StackNet（多層メタモデルネットワークの加重ランク平均）](#StackNet)
+- [Stacking（積み重ね）](#Stacking（積み重ね）)
+- [StackNet（多層メタモデルネットワークの加重ランク平均）](#StackNet（多層メタモデルネットワークの加重ランク平均）)
 ***
 ## Stacking（積み重ね）
 アンサンブルとは異なる機械学習の手法を組み合わせて  
