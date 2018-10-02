@@ -1,8 +1,8 @@
 # TOC
-- [Stacking積み重ね](#Stacking積み重ね)
-- [StackNet多層メタモデルネットワークの加重ランク平均](#StackNet多層メタモデルネットワークの加重ランク平均)
+- [Stacking](#Stacking)
+- [StackNet](#StackNet)
 ***
-## Stacking積み重ね
+## Stacking
 アンサンブルとは異なる機械学習の手法を組み合わせて  
 よりより予測を得る手法のこと  
 様々な手法がある
@@ -29,7 +29,7 @@ a
 a  
 a  
 
-## StackNet多層メタモデルネットワークの加重ランク平均
+## StackNet
 a  
 a  
 a  
