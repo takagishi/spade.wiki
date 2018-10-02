@@ -353,8 +353,8 @@ tSNEはいつでも役立つ魔法のようなものではなく、パラメー�
 ### [[Introduction into ensemble methods|intro_bagging_boosting]]
 ### [[Bagging|intro_bagging_boosting]]
 ### [[Boosting|intro_bagging_boosting]]
-### Stacking
-### StackNet
+### [[Stacking | Stacking_StackNet]]
+### [[StackNet | Stacking_StackNet]]
 ### Ensembling Tips and Tricks
 ### Validation schemes for 2-nd level models
 ### Ensembling implementation notebook
