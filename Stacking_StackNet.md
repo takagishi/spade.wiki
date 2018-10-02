@@ -12,7 +12,7 @@
 + スタッキングの手順（参考サイト）  
 http://segafreder.hatenablog.com/entry/2016/05/24/235822  
 
-+ things to be mindful of（気をつけること）  
++ things to be mindful of（気をつけること）（半分意味不明）  
   +  With time sensitive data - respect time（時間に敏感なデータの場合 - 時間を大事に。。）  
   +  Diversity as important as performance（パフォーマンスと同じくらい重要な多様性）  
   +  Diversity may come from :（多様性は。。）  
