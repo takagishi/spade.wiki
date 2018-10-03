@@ -28,3 +28,6 @@ http://segafreder.hatenablog.com/entry/2016/05/24/235822
 スケーラブルなメタモデリング方法論。  
   +  Stackingを重ねて作るピラミッドのようなアキーテクチャのモデル。  
 （よく分からん！！）  
+
++ 超概要図  
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_StackNet2.png)
