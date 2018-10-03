@@ -1,6 +1,6 @@
 # TOC
 - [Stacking（積み重ね）](#Stacking（積み重ね）)
-- [StackNet（多層メタモデルネットワークの加重ランク平均）](#StackNet（多層メタモデルネットワークの加重ランク平均）)
+- [StackNet多層メタモデルネットワークの加重ランク平均](#StackNet多層メタモデルネットワークの加重ランク平均)
 ***
 ### Stacking（積み重ね）
 ホールドアウトでたくさんのモデルを予測して、  
@@ -21,7 +21,7 @@ http://segafreder.hatenablog.com/entry/2016/05/24/235822
   +  Performance plateauing after N models（N個のモデルの後のパフォーマンスの不安定化）  
   +  Meta model is normally modest（メタモデルは通常適度である）  
 
-### StackNet（多層メタモデルネットワークの加重ランク平均）
+### StackNet多層メタモデルネットワークの加重ランク平均
 + What is StackNet  
   +  複数レベルのニューラルネットワークアーキテクチャで複数のモデルを結合するためにStackingを利用する、  
 スケーラブルなメタモデリング方法論。  
