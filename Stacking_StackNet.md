@@ -22,4 +22,8 @@ http://segafreder.hatenablog.com/entry/2016/05/24/235822
   +  Meta model is normally modest（メタモデルは通常適度である）  
 
 ### StackNet（多層メタモデルネットワークの加重ランク平均）
-Stackingを重ねて作るピラミッドのようなアキーテクチャのモデル  
++ What is StackNet  
+  +  複数レベルのニューラルネットワークアーキテクチャで複数のモデルを結合するためにStackingを利用する、  
+スケーラブルなメタモデリング方法論。  
+  +  Stackingを重ねて作るピラミッドのようなアキーテクチャのモデル。  
+（よく分からん！！）  
