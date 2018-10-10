@@ -1,5 +1,5 @@
 [[Home]]  
-* [[Coursera]]  
+* [[Cousera]]  
 * [[gitについて]]  
 * [[実行環境]]    
 　┗[[gitについて]]  
