@@ -12,5 +12,5 @@
 　┣[[HyperParameter]]  
 　┣[[intro_bagging_boosting]]  
 　┣[[Stacking_StackNet]]  
-　┗[[Ensembling_Tips_and_Tricks]]  
+　┗[[Ensembling_Tips_&_Tricks | Ensembling_Tips_and_Tricks]]  
  
