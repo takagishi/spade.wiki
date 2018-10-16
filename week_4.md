@@ -355,7 +355,7 @@ tSNEはいつでも役立つ魔法のようなものではなく、パラメー�
 ### [[Boosting|intro_bagging_boosting]]
 ### [[Stacking | Stacking_StackNet]]
 ### [[StackNet | Stacking_StackNet]]
-### Ensembling Tips and Tricks
+### [[Ensembling Tips and Tricks | Ensembling_Tips_and_Tricks]]
 ### Validation schemes for 2-nd level models
 ### Ensembling implementation notebook
 ### Additional materials and links
