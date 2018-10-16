@@ -1,10 +1,17 @@
 ## Ensembling Tips and Trics
 
-![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_Ensemble_Tips1.png)
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_Ensemble_Tips1.png)  
+アルゴリズムの多様性
 
     - 多様性(diversity)を導入することが非常に重要
-    - 勾配ブースティング木やニューラルネットは、出来るだけ近いパフォーマンスを出すような、1.深いもの、2.中間のもの、3.浅いものを作ると良い。
-    - KNNは、それ単体では比較的パフォーマンスが低いが、メタモデリングにおいては有効。
+    - 勾配ブースティング木やニューラルネットは、出来るだけ近いパフォーマンスを出すような、
+       深さが 1.深いもの、2.中間のもの、3.浅いものを作ると良い。
+    - KNNは、それ単体では他のアルゴリズムよりパフォーマンスが低いが、メタモデリングにおいては有用。
+    - データがそれほど大きくないなら、RBFのような非線形カーネルを持つサポートベクターマシンも有用。但し回帰問題はNG。
+
+入力データの多様性
+
+    - 入力データをわずかに変換させたものを同一のモデルに適用するだけでも、十分な多様性を生み出せる。
     - 
 
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_Ensemble_Tips2.png)
