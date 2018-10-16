@@ -1,4 +1,15 @@
-test
+## Ensembling Tips and Trics
+
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_Ensemble_Tips1.png)
+- 多様性(diversity)を導入することが非常に重要
+- ツリーやニューラルネットに関しては、出来るだけ近いパフォーマンスを出すような、1.深いもの、2.中間のもの、3.浅いものを作るようにする。
+- 
+
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_Ensemble_Tips2.png)
+
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_Ensemble_Tips3.png)
+
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_Ensemble_Tips4.png)
 
 
 ### 最後に伝えたいこと
