@@ -1,9 +1,11 @@
 ## Ensembling Tips and Trics
 
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_Ensemble_Tips1.png)
-- 多様性(diversity)を導入することが非常に重要
-- ツリーやニューラルネットに関しては、出来るだけ近いパフォーマンスを出すような、1.深いもの、2.中間のもの、3.浅いものを作るようにする。
-- 
+
+    - 多様性(diversity)を導入することが非常に重要
+    - 勾配ブースティング木やニューラルネットは、出来るだけ近いパフォーマンスを出すような、1.深いもの、2.中間のもの、3.浅いものを作ると良い。
+    - KNNは、それ単体では比較的パフォーマンスが低いが、メタモデリングにおいては有効。
+    - 
 
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_Ensemble_Tips2.png)
 
