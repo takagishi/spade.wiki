@@ -9,7 +9,8 @@
   ┣[[week_2]]  
   ┣[[week_3]]  
   ┗[[week_4]]  
-　┗[[HyperParameter]]  
-　┗[[intro_bagging_boosting]]
-　┗[[Stacking_StackNet]]
-　┗[[Ensembling_Tips_and_Tricks]]
+　┣[[HyperParameter]]  
+　┣[[intro_bagging_boosting]]  
+　┣[[Stacking_StackNet]]  
+　┗[[Ensembling_Tips_and_Tricks]]  
+ 
