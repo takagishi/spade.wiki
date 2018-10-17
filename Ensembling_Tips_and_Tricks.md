@@ -1,4 +1,4 @@
-## Ensembling Tips and Trics
+## Ensembling Tips and Tricks
 
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_Ensemble_Tips1.png)  
 多様性(diversity)を導入することが非常に重要  
