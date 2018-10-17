@@ -20,6 +20,8 @@ Mikhail Trofimov, Stanislav Semenov, Domitry Altukhovでチームを組んで2�
 
 である。
 
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/week5_cf1.PNG)
+
 トレーニングデータは10,000サンプル、テストデータは20,000サンプルあった。
 
 ## Metric
@@ -34,11 +36,19 @@ Mikhail Trofimov, Stanislav Semenov, Domitry Altukhovでチームを組んで2�
 まず、正規化されたNxN混同行列C(クラス分類の結果をまとめたもの)が必要。<br>
 縦軸:failures、横軸:predicted failuresとして構成する？<br>
 Nの値はここでは評価の数4となる。<br>
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/week5_cf2.PNG)
+
 次に、NxNの期待行列E(評価結果と予測結果のヒストグラムかけ合わせたもの)が必要。<br>
 1～4の評価に相関がないとの仮定の下計算される。<br>
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/week5_cf3.PNG)
+
 また、要素の位置に基づいて重み付けされたNxNの重み行列Wが必要。<br>
 この重み付け式はiとjの間の二乗距離をするため、二次重み付けカッパと呼ぶ。<br>
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/week5_cf4.PNG)
+
 最後にカッパは1からWとCの加重和/WとEの加重和を引いたものとして計算できる。<br>
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/week5_cf5.PNG)
+
 このカッパはclassification lossとregression lossと類似した性質を持っており、大きく外した予測が多いほどよりおおくのペナルティをうける。
 
 ## Solution
@@ -89,6 +99,10 @@ Nの値はここでは評価の数4となる。<br>
 様々な特徴のサブセットにいくつかのモデルを構築した。<br>
 それらのモデルを最終的に線形に混合してコンペティションに提出した。
 
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/week5_cf6.PNG)
+
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/week5_cf7.PNG)
+
 ### Kappa optimization
 メトリックには、分類と回帰の両方の特性がある。
 - タスクを回帰と見なす
@@ -113,6 +127,8 @@ SpringleafのコンペティションをEDAの有用な例として紹介する�
 トレーニングデータは145,000サンプル<br>
 匿名の特徴は約2,000件<br>
 これらはEDAの実施中に得られた洞察である。
+
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/week5_sl1.PNG)
 
 ## 0 level
 processed datasetとbasic datasetはEDAから導かれた洞察を利用して新しい特徴を生成した。<br>
@@ -168,6 +184,8 @@ Microsoftマルウェア分類チャレンジ<br>
 約500GBの悪質なソフトウェア実行ファイルが提供される。<br>
 各実行ファイルは、2つの形式で表現されていた。
 
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/week5_mm1.PNG)
+
 1.HEXダンプ<br>
 　…　バイトでファイルを表現<br>
 2.インタラクティブ逆アセンブラ(IDA)<br>
@@ -210,6 +228,8 @@ HEXダンプファイルのバイト数は257(256+特別なシンボル1つ)<br>
 4グラム～10グラムまでを抽出した。<br>
 10グラムで作業するために特徴の選択を行った。(後述)<br>
 その10グラムを用い、XGBoostでフィッティングすることで、トップ30に入ることができた。
+
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/week5_mm2.PNG)
 
 次の特徴はエントロピーである。<br>
 スライディングウィンドウをシーケンス上で動かすことでエントロピーを計算した。<br>
@@ -275,7 +295,7 @@ Cross validationに近いけど違う。<br>
 * ローデータを与えられる<br>
 　- 素晴らしい特徴を見つける
 * トリック<br>
-　- Extreme bagging
-　- 擬似ラベリング
+　- Extreme bagging<br>
+　- 擬似ラベリング<br>
 　- クラスごとのミキシング
 
