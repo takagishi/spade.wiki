@@ -13,3 +13,6 @@
 # Acquire Valued Shoppers Challenge, part 2
 
 # Additional material and links
+
+今興味のあるcompetitionのsolutionをフォーラムの中で見つけることができる。 ここでは、あなたに役立つsolutionのコレクションへのリンクを掲載する。
+
