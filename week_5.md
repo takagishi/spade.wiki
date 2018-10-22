@@ -5,7 +5,7 @@
   - [Metric](#metric)
   - [Solution](#solution)
   - [Conclusion](#conclusion)
-- [Springleaf Marketing Response](#Springleaf-Marketing-Response)
+- [Springleaf Marketing Response](#springleaf-marketing-response)
   - [Problem](#problem)
   - [0 level](#0-level)
   - [1 level](#1-level)
