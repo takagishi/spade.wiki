@@ -16,3 +16,7 @@
 
 今興味のあるcompetitionのsolutionをフォーラムの中で見つけることができる。 ここでは、あなたに役立つsolutionのコレクションへのリンクを掲載する。
 
+- [Kaggle Past Solutions](http://ndres.me/kaggle-past-solutions/)
+- [How to use Kaggle / Help and Documentation](https://www.kaggle.com/wiki/PastSolutions)
+- [Kaggle Competition Past Solutions](http://www.chioka.in/kaggle-competition-solutions/)
+- [github.com/ShuaiW/kaggle-classification](https://github.com/ShuaiW/kaggle-classification/)
