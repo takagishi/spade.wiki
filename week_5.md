@@ -1,3 +1,26 @@
+# TOC
+- [Crowdflower Competition](#crowdflower-competition)
+  - [Problem formulation](#problem-formulation)
+  - [Data](#data)
+  - [Metric](#metric)
+  - [Solution](#solution)
+  - [Conclusion](#conclusion)
+- [Springleaf Marketing Response](#Springleaf-Marketing-Response)
+  - [Problem](#problem)
+  - [0 level](#0-level)
+  - [1 level](#1-level)
+  - [2 level](#2-level)
+  - [3 level](#3-level)
+  - [Conclusion](#conclusion-1)
+- [Microsoft Malware Classification Challenge](#microsoft-malware-classification-challenge)
+  - [Problem description](#problem-description)
+  - [Feature extraction](#feature-extraction)
+  - [Feature processing and selection](#feature-processing-and-selection)
+  - [Models](#models)
+  - [Trick](#trick)
+  - [Conclusion](#conclusion-2)
+
+***
 # Crowdflower Competition
 Mikhail Trofimov, Stanislav Semenov, Domitry Altukhovでチームを組んで2位をとったコンペティションについて話す。
 
@@ -299,10 +322,3 @@ Cross validationに近いけど違う。<br>
 　- 擬似ラベリング<br>
 　- クラスごとのミキシング
 
-# Walmart: Trip Type Classification
-
-# Acquire Valued Shoppers Challenge, part 1
-
-# Acquire Valued Shoppers Challenge, part 2
-
-# Additional material and links
