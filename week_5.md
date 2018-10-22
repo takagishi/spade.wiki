@@ -299,3 +299,10 @@ Cross validationに近いけど違う。<br>
 　- 擬似ラベリング<br>
 　- クラスごとのミキシング
 
+# Walmart: Trip Type Classification
+
+# Acquire Valued Shoppers Challenge, part 1
+
+# Acquire Valued Shoppers Challenge, part 2
+
+# Additional material and links
