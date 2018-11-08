@@ -106,6 +106,18 @@
 - 我々がテスト(検証)していたのはAUC(Area Under the Curve：AUCは0から1までの値をとり、値が1に近いほど判別能が高いことを示す。判別能がランダムであるとき、AUC = 0.5となる)。
 
 ## 3. "Challenges" of this challenge
+- データセットがかなり大きかった、挑戦的だった。3.5億件の取引。
+- 当時、狂った資源(crazy resources)しか持っていなかった。貧弱なPC環境しかなかった。実際には32ビットのWindowsと4ギガバイトのRAMしか搭載していないラップトップでのみ作業していた。
+- 非力なマシンで巨大サイズのクライアントファイルに対処しなければならないことが挑戦的。
+- 特徴量のアイデア持ち得ていなかった。我々が知っていたのは、この顧客には、前に述べたこれらの3つの要素、カテゴリ、ブランド、会社、そしてこの勧告が他に何もなされていない時期で一致したこのオファーが与えられただけだった。
+- トランザクション履歴から特徴量を生成する必要があったが、どの特徴量が最も上手くいくかについて明確な答えはなかった。
+- テスト環境(テストデータ)が非常に不規則であったという事実がある。
+- 学習データとテストデータが異なる顧客を持つ環境として不規則なものを定義することが可能。
+- 次のグラフの見ると、ほとんどのオファーはテストでのみ表示されるか、学習データ内には最小限のオーバーラップで表示されているのが分かる。
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_102.png)  
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_103.png)  
+
+
 ## 4. Handling Big data...
 ## 5. Handling irregularity
 ## 6. Strategies for recommenders
@@ -113,8 +125,6 @@
 ## 8. Collaborative Filtering
 ## 9. Combination
 
-![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_102.png)  
-![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_103.png)  
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_104.png)  
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_105.png)  
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_106.png)  
@@ -125,7 +135,6 @@
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_111.png)  
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_112.png)  
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_113.png)  
-
 
 # Additional material and links
 
