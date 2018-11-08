@@ -78,7 +78,33 @@
 
 # Acquire Valued Shoppers Challenge, part 1-2
 ## 1. Background
+- 「買収された買い物客の挑戦」(the Acquired Valued Shoppers Challenge)
+- 製品のリストと顧客のリストを持っているあなた(販売員)に対して、それらの情報からどの顧客が販売ロイヤルティなどを高めるかをお勧め(recommend)すること。
+
 ## 2. Problem to solve
+※ 我々が解決しようとした実際の問題は何だったか？  
+- 310,000人の買い物客がいて、ほぼ均等に分かれているとする。
+- 私は学習データとテストデータを持っているとする。
+- オファーを受けた時点からのすべての取引データがあり、これは約3億5,000万件の取引であった。
+- このチャレンジに関わるすべての顧客のすべての取引の1年間で、37種類のオファーがあった
+- ここでオファーと言うのは、クーポンである。クーポンは買い物客に送られて、「このアイテムを購入すれば、割引を得ることができますよ！」というたぐいのクーポンである。
+- したがって、そのクーポンは特定のアイテムのことをお勧めすることになる。
+- 我々には割引が何であるか正確には分からない。たぶん、 "あなたは無料で別のアイテムを購入することができます！"みたいな。。。
+- だから、別のプロモーションかもしれないが、原則として、このアイテムを購入するためのインセンティブの一種と考えるべき。
+- 製品の概念は実際にはこの課題には存在しなかった(記載がなかった)が、推測はできた。
+- 少なくとも、存在していたブランド、カテゴリー、および会社のユニークな組み合わせが製品を形成する可能性があると言える。
+
+※ 我々が解決しようとしている実際の問題についてもう少し詳しく説明しましょう。  
+- あなたがタイムラインを持っていると想像してみて。過去1年前から1年間です。
+- 過去に、顧客は店を訪問し、特定の商品を購入し、退店して、別の日に戻って来て、別の訪問をして、より多くの商品を購入する。- それからある時点で、顧客であるあなたは上記したようなクーポンのターゲットに設定されている。
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_101.png)
+- この顧客のすべてのトランザクション履歴はそこで停止する。
+- これまでは、これまでのすべてのことを1年間知ってた。あなたが知っている唯一の事は、顧客が本当にそのクーポンを引き換えたかどうかを知っていること。
+- 結果、その顧客はオファー(クーポン)の商品を買った。
+- また、その学習データの場合にのみ、そのアイテムを再び購入したかどうかを示す特別なフラグも用意されている。
+- 通常、クーポンで誰かを狙うと割引が得られるが、実際にはそれほど利益を上げることはできない。代わりに顧客との長期的な関係を築くことを目指している。(リピーターになってもらいたい)
+- 我々がテスト(検証)していたのはAUC(Area Under the Curve：AUCは0から1までの値をとり、値が1に近いほど判別能が高いことを示す。判別能がランダムであるとき、AUC = 0.5となる)。
+
 ## 3. "Challenges" of this challenge
 ## 4. Handling Big data...
 ## 5. Handling irregularity
@@ -86,6 +112,20 @@
 ## 7. Content-based
 ## 8. Collaborative Filtering
 ## 9. Combination
+
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_102.png)  
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_103.png)  
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_104.png)  
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_105.png)  
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_106.png)  
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_107.png)  
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_108.png)  
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_109.png)  
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_110.png)  
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_111.png)  
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_112.png)  
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_113.png)  
+
 
 # Additional material and links
 
