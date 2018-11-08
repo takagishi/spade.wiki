@@ -77,6 +77,15 @@
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_009.png)
 
 # Acquire Valued Shoppers Challenge, part 1-2
+## 1. Background
+## 2. Problem to solve
+## 3. "Challenges" of this challenge
+## 4. Handling Big data...
+## 5. Handling irregularity
+## 6. Strategies for recommenders
+## 7. Content-based
+## 8. Collaborative Filtering
+## 9. Combination
 
 # Additional material and links
 
