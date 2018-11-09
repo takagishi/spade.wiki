@@ -160,7 +160,7 @@
 - 次にオファー4の予測サンプルを見てみよう。  
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_106.png)  
 - オファー4の母集団全体の性向(Propensity)値は 約0.2。ちなみにオファー2は約0.5だった。  
-- 平均値が(オファー2に比べ)ずっと低く、緑でラベル付けされたすべてのスコアがTARGET=1になっていることを見ることができ、AUCが完全であることが分かる。  
+- 平均値が(オファー2に比べ)ずっと低く、緑でラベル付けされたスコアがすべてTARGET=1になっており、AUCが完全であることが分かる。スコアが0.18未満のものはすべてTARGET=0になっている。    
 
 ## 6. Strategies for recommenders
 ## 7. Content-based
