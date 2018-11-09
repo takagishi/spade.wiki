@@ -146,16 +146,22 @@
 ## 5. Handling irregularity
 ※ この不規則性をどのように処理するか？ ⇒ 最も重要なことだと思うよ。  
 - この課題はこれが勝敗を分けるポイント。
+- 我々が最初にやったこと、テスト対象のものを内部的に複製する方法。（ココ、マジ重要、ホント理解シテホシイ）
+- 普通のやり方：学習データと検証データの間で無作為にデータを分割しようとする。各学習データの各オファーと均等に等しく表された学習データと検証データとで各オファーが均等に出現するように。⇒ でもこの方法は今回はダメ。
+- 最終的にやった方法：例えば、オファー16を予測する場合は、オファー1〜15および17〜24を受け取ったすべての顧客データを使用してモデルを作成し、オファー16を受け取ったすべての顧客について予測を行った。といった具合にオファー24通りそれぞれについて予測モデルを作成した。で、24モデルの出力結果の平均値を取ることをした。学習データのオファー数のバリエーションが多いからこの方法ができた。  
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_104.png)  
+  
+※ これにより良い結果が得られたが、まだ課題があった。。。次の問題を見てみよう。  
+- 下図にオファー2の予測のサンプルを用意したが、実際のターゲット(正解ラベル)は何か？ちなみにここに示しているのはAUCは完璧なスコアのものである。  
+- 値1でラベル付けされたすべての正例(TARGET=1)は緑色にしている。TARGETが値0である赤色のスコアよりも高いスコアになっている。
 
-
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_105.png)  
   
 ## 6. Strategies for recommenders
 ## 7. Content-based
 ## 8. Collaborative Filtering
 ## 9. Combination
 
-![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_104.png)  
-![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_105.png)  
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_106.png)  
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_107.png)  
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_108.png)  
