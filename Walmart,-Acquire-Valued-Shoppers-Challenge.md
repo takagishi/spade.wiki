@@ -153,16 +153,20 @@
   
 ※ これにより良い結果が得られたが、まだ課題があった。。。次の問題を見てみよう。  
 - 下図にオファー2の予測のサンプルを用意したが、実際のターゲット(正解ラベル)は何か？ちなみにここに示しているのはAUCは完璧なスコアのものである。  
-- 値1でラベル付けされたすべての正例(TARGET=1)は緑色にしている。TARGETが値0である赤色のスコアよりも高いスコアになっている。
-
+- 値1でラベル付けされたすべての正例(TARGET=1)は緑色にしている。TARGETが値0である赤色のスコアよりも高いスコアになっている。  
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_105.png)  
+- ここの判別は完璧！スコアのカットオフポイントを 0.5 に設定すれば、0.5より高いスコアではTARGET=1、0.5より低いスコアではTARGET=0となり、完璧に判別できていることになる。
   
+- 次にオファー4の予測サンプルを見てみよう。  
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_106.png)  
+- オファー4の母集団全体の性向(Propensity)値は 約0.2。ちなみにオファー2は約0.5だった。  
+- 平均値が(オファー2に比べ)ずっと低く、緑でラベル付けされたすべてのスコアがTARGET=1になっていることを見ることができ、AUCが完全であることが分かる。  
+
 ## 6. Strategies for recommenders
 ## 7. Content-based
 ## 8. Collaborative Filtering
 ## 9. Combination
 
-![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_106.png)  
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_107.png)  
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_108.png)  
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_109.png)  
