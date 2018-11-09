@@ -161,13 +161,20 @@
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_106.png)  
 - オファー4の母集団全体の性向(Propensity)値は 約0.2。ちなみにオファー2は約0.5だった。  
 - 平均値が(オファー2に比べ)ずっと低く、緑でラベル付けされたスコアがすべてTARGET=1になっており、AUCが完全であることが分かる。スコアが0.18未満のものはすべてTARGET=0になっている。    
+  
+- 下表はオファー2と4を合わせたサンプル。
+![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_107.png)  
+- 0.8よりも高いスコアを持つものはすべて安全に(確実に)TARGET=1を、0.18よりも小さいものはすべてTARGET=0とできる。だから、我々は2つの得点(カットオフポイント)を持っていると言える。  
+- ただし、1つのオファーでしかAUCでテストされていないので、我々はすべてのオファーについてAUCを検証した。どんなオファーに対しても一般化している(汎化された？過学習していない？)スコアが算出されるかどうかが興味のポイント。(⇒でも結果はザンネンなことに・・・)
+-   
+
+
 
 ## 6. Strategies for recommenders
 ## 7. Content-based
 ## 8. Collaborative Filtering
 ## 9. Combination
 
-![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_107.png)  
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_108.png)  
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_109.png)  
 ![](https://github.com/takagishi/spade/blob/master/wiki/cousera/5week_image_tn_110.png)  
