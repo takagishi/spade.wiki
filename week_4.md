@@ -338,6 +338,9 @@ tSNEはいつでも役立つ魔法のようなものではなく、パラメー�
 
 ## Advanced features II programming assignment
 ### [KNN features implementation](https://github.com/takagishi/spade/blob/master/wiki/cousera/4week_KNNfeatures/compute_KNN_features.ipynb)
+**Springleaf:**
+金融会社、顧客に個人ローンや自動車ローンといった融資をしている。
+今回は、ダイレクトメールを顧客に送信するか予測する。
 
 ***
 
